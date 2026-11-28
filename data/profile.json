@@ -526,7 +526,7 @@
   ],
   "contributions": {
     "start": "2025-11-23",
-    "total": 3228,
+    "total": 3232,
     "counts": [
       0,
       6,
@@ -898,7 +898,7 @@
       6,
       7,
       20,
-      2
+      6
     ],
     "levels": [
       0,
@@ -1282,7 +1282,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31695
+      "stars": 31694
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1296,6 +1296,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 591,
+      "sha": "e8265ad",
+      "title": "perf(dox): one page-shell chunk for the scripts on every page (DOX-G18, #583)",
+      "date": "2026-11-28T13:54:55Z",
+      "url": "https://github.com/northguild/gmt/pull/591"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 590,
+      "sha": "32a99df",
+      "title": "fix(dox): `/upstream` outcome lines render code spans, and the kill test waits for the reap",
+      "date": "2026-11-28T10:34:53Z",
+      "url": "https://github.com/northguild/gmt/pull/590"
+    },
     {
       "repo": "northguild/gmt",
       "number": 589,
@@ -1343,22 +1359,6 @@
       "title": "feat(dox): Sun and Moon imagery, the planets and small bodies, and a Look at bar in the landing sky (DOX-G16, #578)",
       "date": "2026-11-27T08:45:52Z",
       "url": "https://github.com/northguild/gmt/pull/584"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 585,
-      "sha": "5a62cc3",
-      "title": "fix(dox): record tc39/proposal-temporal#3343, the fix for #3342",
-      "date": "2026-11-27T07:51:02Z",
-      "url": "https://github.com/northguild/gmt/pull/585"
-    },
-    {
-      "repo": "northguild/worktree",
-      "number": 377,
-      "sha": "0c72cda",
-      "title": "chore(workflow): update to 0.31.0",
-      "date": "2026-11-25T22:26:21Z",
-      "url": "https://github.com/northguild/worktree/pull/377"
     }
   ]
 }
