@@ -526,7 +526,7 @@
   ],
   "contributions": {
     "start": "2025-11-30",
-    "total": 3233,
+    "total": 3234,
     "counts": [
       0,
       4,
@@ -892,7 +892,7 @@
       7,
       20,
       6,
-      1
+      2
     ],
     "levels": [
       0,
@@ -1270,7 +1270,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31702
+      "stars": 31703
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1284,6 +1284,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/worktree",
+      "number": 381,
+      "sha": "c585443",
+      "title": "feat(docs): per-page share cards",
+      "date": "2026-11-29T20:21:45Z",
+      "url": "https://github.com/northguild/worktree/pull/381"
+    },
     {
       "repo": "northguild/gmt",
       "number": 591,
@@ -1339,14 +1347,6 @@
       "title": "chore(site): search crawlers skip the gmt `.md` twins and query URLs (northguild/gmt#559)",
       "date": "2026-11-27T13:48:13Z",
       "url": "https://github.com/northguild/northguild.dev/pull/29"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 584,
-      "sha": "da68231",
-      "title": "feat(dox): Sun and Moon imagery, the planets and small bodies, and a Look at bar in the landing sky (DOX-G16, #578)",
-      "date": "2026-11-27T08:45:52Z",
-      "url": "https://github.com/northguild/gmt/pull/584"
     }
   ]
 }
