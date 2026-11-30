@@ -526,7 +526,7 @@
   ],
   "contributions": {
     "start": "2025-11-30",
-    "total": 3222,
+    "total": 3243,
     "counts": [
       0,
       4,
@@ -893,7 +893,7 @@
       20,
       6,
       2,
-      2
+      23
     ],
     "levels": [
       0,
@@ -1272,7 +1272,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31701
+      "stars": 31702
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1282,10 +1282,42 @@
       "state": "merged",
       "opened": "2026-11-14T19:50:12Z",
       "merged": "2026-11-15T09:05:45Z",
-      "stars": 202
+      "stars": 203
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 597,
+      "sha": "1a8b554",
+      "title": "fix(dox): select the Chromium-only browser tests by file name, not skipIf",
+      "date": "2026-11-30T18:52:43Z",
+      "url": "https://github.com/northguild/gmt/pull/597"
+    },
+    {
+      "repo": "northguild/worktree",
+      "number": 383,
+      "sha": "7c61a24",
+      "title": "fix(cleanup): find a squash-merged worktree when the base moved around it",
+      "date": "2026-11-30T17:18:45Z",
+      "url": "https://github.com/northguild/worktree/pull/383"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 595,
+      "sha": "d217120",
+      "title": "fix(dox): press the Sunshine inset frames at rest, and slim the Dox CI",
+      "date": "2026-11-30T11:26:45Z",
+      "url": "https://github.com/northguild/gmt/pull/595"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 594,
+      "sha": "337bbd6",
+      "title": "feat(dox): cut the Dox gates to three and close the gate set (DOX-G19)",
+      "date": "2026-11-30T10:17:04Z",
+      "url": "https://github.com/northguild/gmt/pull/594"
+    },
     {
       "repo": "northguild/worktree",
       "number": 381,
@@ -1317,38 +1349,6 @@
       "title": "fix(dox): sync upstream filings and say why fullcalendar/temporal-polyfill#127 and #132 closed",
       "date": "2026-11-28T07:08:46Z",
       "url": "https://github.com/northguild/gmt/pull/589"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 588,
-      "sha": "8244141",
-      "title": "fix(dox): run the slash smoke rows locally, settle before reading links, close DOX-G17",
-      "date": "2026-11-27T15:44:27Z",
-      "url": "https://github.com/northguild/gmt/pull/588"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 586,
-      "sha": "8a37e2e",
-      "title": "fix(dox): landing sky follow-ups: Look at row, band frames, globe toolbar and Neptune (DOX-G16, #578)",
-      "date": "2026-11-27T15:21:56Z",
-      "url": "https://github.com/northguild/gmt/pull/586"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 587,
-      "sha": "a0506a1",
-      "title": "fix(dox): one permanent hop to each page, and search crawlers skip the `.md` twins and query URLs (DOX-G17, #559)",
-      "date": "2026-11-27T14:09:53Z",
-      "url": "https://github.com/northguild/gmt/pull/587"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 29,
-      "sha": "5667146",
-      "title": "chore(site): search crawlers skip the gmt `.md` twins and query URLs (northguild/gmt#559)",
-      "date": "2026-11-27T13:48:13Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/29"
     }
   ]
 }
