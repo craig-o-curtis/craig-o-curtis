@@ -1,18 +1,18 @@
 {
   "packages": {
-    "@northguild/worktree": {
-      "version": "3.1.1",
-      "lastRelease": "2026-11-25T13:52:41Z"
-    },
     "@northguild/gmt": {
-      "version": "1.23.1",
-      "lastRelease": "2026-11-21T17:32:49Z"
+      "version": "1.24.0",
+      "lastRelease": "2026-12-01T15:08:50Z"
+    },
+    "@northguild/worktree": {
+      "version": "3.2.0",
+      "lastRelease": "2026-11-30T20:49:55Z"
     }
   },
   "gmt": {
-    "tests": 78348,
+    "tests": 78184,
     "functions": 781,
-    "executions": 2350440,
+    "executions": 2345520,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -34,9 +34,21 @@
     "namespaces": 21
   },
   "worktree": {
-    "commands": 9
+    "commands": 10
   },
   "releases": [
+    {
+      "repo": "northguild/gmt",
+      "name": "@northguild/gmt@1.24.0",
+      "url": "https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.24.0",
+      "date": "2026-12-01T15:08:50Z"
+    },
+    {
+      "repo": "northguild/worktree",
+      "name": "v3.2.0",
+      "url": "https://github.com/northguild/worktree/releases/tag/v3.2.0",
+      "date": "2026-11-30T20:49:55Z"
+    },
     {
       "repo": "northguild/worktree",
       "name": "v3.1.1",
@@ -526,7 +538,7 @@
   ],
   "contributions": {
     "start": "2025-11-30",
-    "total": 3243,
+    "total": 3254,
     "counts": [
       0,
       4,
@@ -893,7 +905,8 @@
       20,
       6,
       2,
-      23
+      24,
+      10
     ],
     "levels": [
       0,
@@ -1261,6 +1274,7 @@
       1,
       1,
       1,
+      1,
       1
     ]
   },
@@ -1272,7 +1286,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31702
+      "stars": 31706
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1288,67 +1302,67 @@
   "activity": [
     {
       "repo": "northguild/gmt",
-      "number": 597,
-      "sha": "1a8b554",
-      "title": "fix(dox): select the Chromium-only browser tests by file name, not skipIf",
-      "date": "2026-11-30T18:52:43Z",
-      "url": "https://github.com/northguild/gmt/pull/597"
+      "number": 602,
+      "sha": "175b815",
+      "title": "fix(release): remove the empty changeset that blocks the 1.24.0 publish",
+      "date": "2026-12-01T15:04:16Z",
+      "url": "https://github.com/northguild/gmt/pull/602"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 601,
+      "sha": "1ca9aca",
+      "title": "fix(release): wait for the pack artifact before publishing",
+      "date": "2026-12-01T14:27:41Z",
+      "url": "https://github.com/northguild/gmt/pull/601"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 600,
+      "sha": "42d2f2e",
+      "title": "release: v1.24.0",
+      "date": "2026-12-01T12:42:17Z",
+      "url": "https://github.com/northguild/gmt/pull/600"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 599,
+      "sha": "9ce9812",
+      "title": "fix(dox): compare bundle size with 1.23.1 and build gmt-oxlint before `dox:dev`",
+      "date": "2026-12-01T12:18:56Z",
+      "url": "https://github.com/northguild/gmt/pull/599"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 598,
+      "sha": "6b6c191",
+      "title": "fix(canary): tag the WebKit defects the old workarounds hid",
+      "date": "2026-12-01T11:56:14Z",
+      "url": "https://github.com/northguild/gmt/pull/598"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 464,
+      "sha": "4007e9f",
+      "title": "feat(core): move GMT onto temporal-polyfill",
+      "date": "2026-12-01T11:02:00Z",
+      "url": "https://github.com/northguild/gmt/pull/464"
     },
     {
       "repo": "northguild/worktree",
-      "number": 383,
-      "sha": "7c61a24",
-      "title": "fix(cleanup): find a squash-merged worktree when the base moved around it",
-      "date": "2026-11-30T17:18:45Z",
-      "url": "https://github.com/northguild/worktree/pull/383"
+      "number": 393,
+      "sha": "4b5181a",
+      "title": "chore(release): 3.2.0",
+      "date": "2026-11-30T20:48:05Z",
+      "url": "https://github.com/northguild/worktree/pull/393"
     },
     {
       "repo": "northguild/gmt",
-      "number": 595,
-      "sha": "d217120",
-      "title": "fix(dox): press the Sunshine inset frames at rest, and slim the Dox CI",
-      "date": "2026-11-30T11:26:45Z",
-      "url": "https://github.com/northguild/gmt/pull/595"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 594,
-      "sha": "337bbd6",
-      "title": "feat(dox): cut the Dox gates to three and close the gate set (DOX-G19)",
-      "date": "2026-11-30T10:17:04Z",
-      "url": "https://github.com/northguild/gmt/pull/594"
-    },
-    {
-      "repo": "northguild/worktree",
-      "number": 381,
-      "sha": "c585443",
-      "title": "feat(docs): per-page share cards",
-      "date": "2026-11-29T20:21:45Z",
-      "url": "https://github.com/northguild/worktree/pull/381"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 591,
-      "sha": "e8265ad",
-      "title": "perf(dox): one page-shell chunk for the scripts on every page (DOX-G18, #583)",
-      "date": "2026-11-28T13:54:55Z",
-      "url": "https://github.com/northguild/gmt/pull/591"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 590,
-      "sha": "32a99df",
-      "title": "fix(dox): `/upstream` outcome lines render code spans, and the kill test waits for the reap",
-      "date": "2026-11-28T10:34:53Z",
-      "url": "https://github.com/northguild/gmt/pull/590"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 589,
-      "sha": "43dd869",
-      "title": "fix(dox): sync upstream filings and say why fullcalendar/temporal-polyfill#127 and #132 closed",
-      "date": "2026-11-28T07:08:46Z",
-      "url": "https://github.com/northguild/gmt/pull/589"
+      "number": 596,
+      "sha": "01e0be9",
+      "title": "docs: add an accessibility statement and barrier form (DOX-G20)",
+      "date": "2026-11-30T19:40:10Z",
+      "url": "https://github.com/northguild/gmt/pull/596"
     }
   ]
 }

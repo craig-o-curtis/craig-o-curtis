@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="310" viewBox="0 0 852 310" role="img" aria-labelledby="title">
-<title id="title">Recently merged at @northguild, newest first: gmt: fix(dox): select the Chromium-only browser tests by file name, not skipIf (Nov 30); worktree: fix(cleanup): find a squash-merged worktree when the base moved around it (Nov 30); gmt: fix(dox): press the Sunshine inset frames at rest, and slim the Dox CI (Nov 30); gmt: feat(dox): cut the Dox gates to three and close the gate set (DOX-G19) (Nov 30); worktree: feat(docs): per-page share cards (Nov 29); gmt: perf(dox): one page-shell chunk for the scripts on every page (DOX-G18, #583) (Nov 28); gmt: fix(dox): `/upstream` outcome lines render code spans, and the kill test waits for the reap (Nov 28); gmt: fix(dox): sync upstream filings and say why fullcalendar/temporal-polyfill#127 and #132 closed (Nov 28).</title>
+<title id="title">Recently merged at @northguild, newest first: gmt: fix(release): remove the empty changeset that blocks the 1.24.0 publish (Dec 1); gmt: fix(release): wait for the pack artifact before publishing (Dec 1); gmt: release: v1.24.0 (Dec 1); gmt: fix(dox): compare bundle size with 1.23.1 and build gmt-oxlint before `dox:dev` (Dec 1); gmt: fix(canary): tag the WebKit defects the old workarounds hid (Dec 1); gmt: feat(core): move GMT onto temporal-polyfill (Dec 1); worktree: chore(release): 3.2.0 (Nov 30); gmt: docs: add an accessibility statement and barrier form (DOX-G20) (Nov 30).</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -29,59 +29,59 @@
   <text class="comment" x="318.4" y="54" font-size="13" fill="#2e7d32"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
     <text x="22" y="84" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#3f7a4f">1a8b554</text>
+    <text x="37.6" y="84" font-size="13" fill="#3f7a4f">175b815</text>
     <text x="100" y="84" font-size="13" fill="#006d77">(gmt)</text>
-    <text x="185.8" y="84" font-size="13" fill="#0b5d1e" textLength="569.4" lengthAdjust="spacingAndGlyphs">fix(dox): select the Chromium-only browser tests by file name, not skipIf</text>
-    <text x="818" y="84" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 30</text>
+    <text x="185.8" y="84" font-size="13" fill="#0b5d1e" textLength="553.8" lengthAdjust="spacingAndGlyphs">fix(release): remove the empty changeset that blocks the 1.24.0 publish</text>
+    <text x="818" y="84" font-size="13" fill="#3f7a4f" text-anchor="end">Dec  1</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
     <text x="22" y="105" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#3f7a4f">7c61a24</text>
-    <text x="100" y="105" font-size="13" fill="#006d77">(worktree)</text>
-    <text x="185.8" y="105" font-size="13" fill="#0b5d1e" textLength="569.4" lengthAdjust="spacingAndGlyphs">fix(cleanup): find a squash-merged worktree when the base moved around it</text>
-    <text x="818" y="105" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 30</text>
+    <text x="37.6" y="105" font-size="13" fill="#3f7a4f">1ca9aca</text>
+    <text x="100" y="105" font-size="13" fill="#006d77">(gmt)</text>
+    <text x="185.8" y="105" font-size="13" fill="#0b5d1e" textLength="452.4" lengthAdjust="spacingAndGlyphs">fix(release): wait for the pack artifact before publishing</text>
+    <text x="818" y="105" font-size="13" fill="#3f7a4f" text-anchor="end">Dec  1</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
     <text x="22" y="126" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#3f7a4f">d217120</text>
+    <text x="37.6" y="126" font-size="13" fill="#3f7a4f">42d2f2e</text>
     <text x="100" y="126" font-size="13" fill="#006d77">(gmt)</text>
-    <text x="185.8" y="126" font-size="13" fill="#0b5d1e" textLength="546" lengthAdjust="spacingAndGlyphs">fix(dox): press the Sunshine inset frames at rest, and slim the Dox CI</text>
-    <text x="818" y="126" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 30</text>
+    <text x="185.8" y="126" font-size="13" fill="#0b5d1e" textLength="124.8" lengthAdjust="spacingAndGlyphs">release: v1.24.0</text>
+    <text x="818" y="126" font-size="13" fill="#3f7a4f" text-anchor="end">Dec  1</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
     <text x="22" y="147" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#3f7a4f">337bbd6</text>
+    <text x="37.6" y="147" font-size="13" fill="#3f7a4f">9ce9812</text>
     <text x="100" y="147" font-size="13" fill="#006d77">(gmt)</text>
-    <text x="185.8" y="147" font-size="13" fill="#0b5d1e" textLength="546" lengthAdjust="spacingAndGlyphs">feat(dox): cut the Dox gates to three and close the gate set (DOX-G19)</text>
-    <text x="818" y="147" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 30</text>
+    <text x="185.8" y="147" font-size="13" fill="#0b5d1e" textLength="569.4" lengthAdjust="spacingAndGlyphs">fix(dox): compare bundle size with 1.23.1 and build gmt-oxlint before `d…</text>
+    <text x="818" y="147" font-size="13" fill="#3f7a4f" text-anchor="end">Dec  1</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
     <text x="22" y="168" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#3f7a4f">c585443</text>
-    <text x="100" y="168" font-size="13" fill="#006d77">(worktree)</text>
-    <text x="185.8" y="168" font-size="13" fill="#0b5d1e" textLength="249.6" lengthAdjust="spacingAndGlyphs">feat(docs): per-page share cards</text>
-    <text x="818" y="168" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 29</text>
+    <text x="37.6" y="168" font-size="13" fill="#3f7a4f">6b6c191</text>
+    <text x="100" y="168" font-size="13" fill="#006d77">(gmt)</text>
+    <text x="185.8" y="168" font-size="13" fill="#0b5d1e" textLength="460.2" lengthAdjust="spacingAndGlyphs">fix(canary): tag the WebKit defects the old workarounds hid</text>
+    <text x="818" y="168" font-size="13" fill="#3f7a4f" text-anchor="end">Dec  1</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
     <text x="22" y="189" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#3f7a4f">e8265ad</text>
+    <text x="37.6" y="189" font-size="13" fill="#3f7a4f">4007e9f</text>
     <text x="100" y="189" font-size="13" fill="#006d77">(gmt)</text>
-    <text x="185.8" y="189" font-size="13" fill="#0b5d1e" textLength="561.6" lengthAdjust="spacingAndGlyphs">perf(dox): one page-shell chunk for the scripts on every page (DOX-G18,…</text>
-    <text x="818" y="189" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 28</text>
+    <text x="185.8" y="189" font-size="13" fill="#0b5d1e" textLength="335.4" lengthAdjust="spacingAndGlyphs">feat(core): move GMT onto temporal-polyfill</text>
+    <text x="818" y="189" font-size="13" fill="#3f7a4f" text-anchor="end">Dec  1</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
     <text x="22" y="210" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#3f7a4f">32a99df</text>
-    <text x="100" y="210" font-size="13" fill="#006d77">(gmt)</text>
-    <text x="185.8" y="210" font-size="13" fill="#0b5d1e" textLength="569.4" lengthAdjust="spacingAndGlyphs">fix(dox): `/upstream` outcome lines render code spans, and the kill test…</text>
-    <text x="818" y="210" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 28</text>
+    <text x="37.6" y="210" font-size="13" fill="#3f7a4f">4b5181a</text>
+    <text x="100" y="210" font-size="13" fill="#006d77">(worktree)</text>
+    <text x="185.8" y="210" font-size="13" fill="#0b5d1e" textLength="163.8" lengthAdjust="spacingAndGlyphs">chore(release): 3.2.0</text>
+    <text x="818" y="210" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 30</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
     <text x="22" y="231" font-size="13" fill="#0b5d1e">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#3f7a4f">43dd869</text>
+    <text x="37.6" y="231" font-size="13" fill="#3f7a4f">01e0be9</text>
     <text x="100" y="231" font-size="13" fill="#006d77">(gmt)</text>
-    <text x="185.8" y="231" font-size="13" fill="#0b5d1e" textLength="569.4" lengthAdjust="spacingAndGlyphs">fix(dox): sync upstream filings and say why fullcalendar/temporal-polyfi…</text>
-    <text x="818" y="231" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 28</text>
+    <text x="185.8" y="231" font-size="13" fill="#0b5d1e" textLength="491.4" lengthAdjust="spacingAndGlyphs">docs: add an accessibility statement and barrier form (DOX-G20)</text>
+    <text x="818" y="231" font-size="13" fill="#3f7a4f" text-anchor="end">Nov 30</text>
   </g>
   <g class="end"><text x="22" y="272" font-size="13" fill="#3f7a4f">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#0b5d1e"/></g>
 </g>
