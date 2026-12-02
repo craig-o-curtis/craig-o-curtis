@@ -1,12 +1,12 @@
 {
   "packages": {
-    "@northguild/gmt": {
-      "version": "1.24.0",
-      "lastRelease": "2026-12-01T15:08:50Z"
-    },
     "@northguild/worktree": {
       "version": "3.2.0",
       "lastRelease": "2026-11-30T20:49:55Z"
+    },
+    "@northguild/gmt": {
+      "version": "1.24.0",
+      "lastRelease": "2026-12-01T15:08:50Z"
     }
   },
   "gmt": {
@@ -538,7 +538,7 @@
   ],
   "contributions": {
     "start": "2025-11-30",
-    "total": 3254,
+    "total": 3255,
     "counts": [
       0,
       4,
@@ -906,7 +906,8 @@
       6,
       2,
       24,
-      10
+      11,
+      0
     ],
     "levels": [
       0,
@@ -1275,7 +1276,8 @@
       1,
       1,
       1,
-      1
+      1,
+      0
     ]
   },
   "submissions": [
@@ -1286,7 +1288,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31706
+      "stars": 31708
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
