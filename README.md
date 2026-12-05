@@ -97,7 +97,7 @@ Open source, published to npm, with a release most weeks. The figures on these c
 <!-- releases:start -->
 | Project | Latest release | Date | Releases, last 90 days |
 | --- | --- | --- | ---: |
-| [gmt](https://github.com/northguild/gmt) | [`@northguild/gmt@1.24.0`](https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.24.0) | 2026-12-01 | 11 |
+| [gmt](https://github.com/northguild/gmt) | [`@northguild/gmt@1.24.0`](https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.24.0) | 2026-12-01 | 10 |
 | [worktree](https://github.com/northguild/worktree) | [`v3.2.0`](https://github.com/northguild/worktree/releases/tag/v3.2.0) | 2026-11-30 | 14 |
 <!-- releases:end -->
 
