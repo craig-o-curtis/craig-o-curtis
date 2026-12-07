@@ -538,7 +538,7 @@
   ],
   "contributions": {
     "start": "2025-12-07",
-    "total": 3563,
+    "total": 3597,
     "counts": [
       0,
       1,
@@ -904,8 +904,8 @@
       97,
       7,
       7,
-      22,
-      0
+      23,
+      33
     ],
     "levels": [
       0,
@@ -1273,7 +1273,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1284,7 +1284,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31737
+      "stars": 31739
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1298,6 +1298,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 603,
+      "sha": "af441be",
+      "title": "docs(readme): drop the \"most tested\" claim from the opening line",
+      "date": "2026-12-07T13:03:29Z",
+      "url": "https://github.com/northguild/gmt/pull/603"
+    },
+    {
+      "repo": "northguild/northguild.dev",
+      "number": 30,
+      "sha": "58d7251",
+      "title": "Raster favicons, manifest, fuller title and description, asset caching",
+      "date": "2026-12-07T11:59:39Z",
+      "url": "https://github.com/northguild/northguild.dev/pull/30"
+    },
     {
       "repo": "northguild/gmt",
       "number": 602,
@@ -1345,22 +1361,6 @@
       "title": "feat(core): move GMT onto temporal-polyfill",
       "date": "2026-12-01T11:02:00Z",
       "url": "https://github.com/northguild/gmt/pull/464"
-    },
-    {
-      "repo": "northguild/worktree",
-      "number": 393,
-      "sha": "4b5181a",
-      "title": "chore(release): 3.2.0",
-      "date": "2026-11-30T20:48:05Z",
-      "url": "https://github.com/northguild/worktree/pull/393"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 596,
-      "sha": "01e0be9",
-      "title": "docs: add an accessibility statement and barrier form (DOX-G20)",
-      "date": "2026-11-30T19:40:10Z",
-      "url": "https://github.com/northguild/gmt/pull/596"
     }
   ]
 }
