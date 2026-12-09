@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 78184,
+    "tests": 78185,
     "functions": 781,
-    "executions": 2345520,
+    "executions": 2345550,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -538,7 +538,7 @@
   ],
   "contributions": {
     "start": "2025-12-07",
-    "total": 3624,
+    "total": 3667,
     "counts": [
       0,
       1,
@@ -902,11 +902,12 @@
       75,
       86,
       97,
-      7,
-      7,
+      16,
+      8,
       23,
       33,
-      27
+      29,
+      31
     ],
     "levels": [
       0,
@@ -1275,6 +1276,7 @@
       1,
       1,
       1,
+      1,
       1
     ]
   },
@@ -1286,7 +1288,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31748
+      "stars": 31753
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1300,6 +1302,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 607,
+      "sha": "0875f97",
+      "title": "chore(canary): stop timed native-suite rows flapping, record each fix release on its filing (CNRY-2)",
+      "date": "2026-12-09T10:48:06Z",
+      "url": "https://github.com/northguild/gmt/pull/607"
+    },
     {
       "repo": "northguild/gmt",
       "number": 603,
@@ -1355,14 +1365,6 @@
       "title": "fix(canary): tag the WebKit defects the old workarounds hid",
       "date": "2026-12-01T11:56:14Z",
       "url": "https://github.com/northguild/gmt/pull/598"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 464,
-      "sha": "4007e9f",
-      "title": "feat(core): move GMT onto temporal-polyfill",
-      "date": "2026-12-01T11:02:00Z",
-      "url": "https://github.com/northguild/gmt/pull/464"
     }
   ]
 }
