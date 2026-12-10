@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 78185,
-    "functions": 781,
-    "executions": 2345550,
+    "tests": 79486,
+    "functions": 788,
+    "executions": 2384580,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -538,7 +538,7 @@
   ],
   "contributions": {
     "start": "2025-12-07",
-    "total": 3227,
+    "total": 3258,
     "counts": [
       0,
       1,
@@ -907,7 +907,8 @@
       23,
       33,
       28,
-      42
+      42,
+      31
     ],
     "levels": [
       0,
@@ -1277,6 +1278,7 @@
       1,
       2,
       2,
+      2,
       2
     ]
   },
@@ -1288,7 +1290,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31754
+      "stars": 31759
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1302,6 +1304,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 612,
+      "sha": "9f8166f",
+      "title": "feat(core): read and build a date's calendar fields",
+      "date": "2026-12-10T11:35:16Z",
+      "url": "https://github.com/northguild/gmt/pull/612"
+    },
     {
       "repo": "northguild/gmt",
       "number": 607,
@@ -1357,14 +1367,6 @@
       "title": "fix(dox): compare bundle size with 1.23.1 and build gmt-oxlint before `dox:dev`",
       "date": "2026-12-01T12:18:56Z",
       "url": "https://github.com/northguild/gmt/pull/599"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 598,
-      "sha": "6b6c191",
-      "title": "fix(canary): tag the WebKit defects the old workarounds hid",
-      "date": "2026-12-01T11:56:14Z",
-      "url": "https://github.com/northguild/gmt/pull/598"
     }
   ]
 }
