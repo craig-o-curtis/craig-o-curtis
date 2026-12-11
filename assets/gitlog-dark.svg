@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="310" viewBox="0 0 852 310" role="img" aria-labelledby="title">
-<title id="title">Recently merged at @northguild, newest first: gmt: release: v1.25.0 (Dec 10); gmt: feat(core): compute chinese and dangi dates that match Temporal on every machine (CORE-117) (Dec 10); gmt: feat(core): read and build a date's calendar fields (Dec 10); gmt: chore(canary): stop timed native-suite rows flapping, record each fix release on its filing (CNRY-2) (Dec 9); gmt: docs(readme): drop the &quot;most tested&quot; claim from the opening line (Dec 7); northguild.dev: Raster favicons, manifest, fuller title and description, asset caching (Dec 7); gmt: fix(release): remove the empty changeset that blocks the 1.24.0 publish (Dec 1); gmt: fix(release): wait for the pack artifact before publishing (Dec 1).</title>
+<title id="title">Recently merged at @northguild, newest first: gmt: feat(dox): slides revisit, Deck 0 and the /slides/ index (DOX-G21) (Dec 11); gmt: release: v1.25.0 (Dec 10); gmt: feat(core): compute chinese and dangi dates that match Temporal on every machine (CORE-117) (Dec 10); gmt: feat(core): read and build a date's calendar fields (Dec 10); gmt: chore(canary): stop timed native-suite rows flapping, record each fix release on its filing (CNRY-2) (Dec 9); gmt: docs(readme): drop the &quot;most tested&quot; claim from the opening line (Dec 7); northguild.dev: Raster favicons, manifest, fuller title and description, asset caching (Dec 7); gmt: fix(release): remove the empty changeset that blocks the 1.24.0 publish (Dec 1).</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -29,58 +29,58 @@
   <text class="comment" x="318.4" y="54" font-size="13" fill="#008000"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
     <text x="22" y="84" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#00a000">f9586ca</text>
+    <text x="37.6" y="84" font-size="13" fill="#00a000">a00e9d8</text>
     <text x="100" y="84" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="84" font-size="13" fill="#00ff00" textLength="124.8" lengthAdjust="spacingAndGlyphs">release: v1.25.0</text>
-    <text x="818" y="84" font-size="13" fill="#00a000" text-anchor="end">Dec 10</text>
+    <text x="232.6" y="84" font-size="13" fill="#00ff00" textLength="514.8" lengthAdjust="spacingAndGlyphs">feat(dox): slides revisit, Deck 0 and the /slides/ index (DOX-G21)</text>
+    <text x="818" y="84" font-size="13" fill="#00a000" text-anchor="end">Dec 11</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
     <text x="22" y="105" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#00a000">bee3647</text>
+    <text x="37.6" y="105" font-size="13" fill="#00a000">f9586ca</text>
     <text x="100" y="105" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="105" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">feat(core): compute chinese and dangi dates that match Temporal on…</text>
+    <text x="232.6" y="105" font-size="13" fill="#00ff00" textLength="124.8" lengthAdjust="spacingAndGlyphs">release: v1.25.0</text>
     <text x="818" y="105" font-size="13" fill="#00a000" text-anchor="end">Dec 10</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
     <text x="22" y="126" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#00a000">9f8166f</text>
+    <text x="37.6" y="126" font-size="13" fill="#00a000">bee3647</text>
     <text x="100" y="126" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="126" font-size="13" fill="#00ff00" textLength="397.8" lengthAdjust="spacingAndGlyphs">feat(core): read and build a date's calendar fields</text>
+    <text x="232.6" y="126" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">feat(core): compute chinese and dangi dates that match Temporal on…</text>
     <text x="818" y="126" font-size="13" fill="#00a000" text-anchor="end">Dec 10</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
     <text x="22" y="147" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#00a000">0875f97</text>
+    <text x="37.6" y="147" font-size="13" fill="#00a000">9f8166f</text>
     <text x="100" y="147" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="147" font-size="13" fill="#00ff00" textLength="514.8" lengthAdjust="spacingAndGlyphs">chore(canary): stop timed native-suite rows flapping, record each…</text>
-    <text x="818" y="147" font-size="13" fill="#00a000" text-anchor="end">Dec  9</text>
+    <text x="232.6" y="147" font-size="13" fill="#00ff00" textLength="397.8" lengthAdjust="spacingAndGlyphs">feat(core): read and build a date's calendar fields</text>
+    <text x="818" y="147" font-size="13" fill="#00a000" text-anchor="end">Dec 10</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
     <text x="22" y="168" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#00a000">af441be</text>
+    <text x="37.6" y="168" font-size="13" fill="#00a000">0875f97</text>
     <text x="100" y="168" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="168" font-size="13" fill="#00ff00" textLength="499.2" lengthAdjust="spacingAndGlyphs">docs(readme): drop the &quot;most tested&quot; claim from the opening line</text>
-    <text x="818" y="168" font-size="13" fill="#00a000" text-anchor="end">Dec  7</text>
+    <text x="232.6" y="168" font-size="13" fill="#00ff00" textLength="514.8" lengthAdjust="spacingAndGlyphs">chore(canary): stop timed native-suite rows flapping, record each…</text>
+    <text x="818" y="168" font-size="13" fill="#00a000" text-anchor="end">Dec  9</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
     <text x="22" y="189" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#00a000">58d7251</text>
-    <text x="100" y="189" font-size="13" fill="#00ffff">(northguild.dev)</text>
-    <text x="232.6" y="189" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">Raster favicons, manifest, fuller title and description, asset cac…</text>
+    <text x="37.6" y="189" font-size="13" fill="#00a000">af441be</text>
+    <text x="100" y="189" font-size="13" fill="#00ffff">(gmt)</text>
+    <text x="232.6" y="189" font-size="13" fill="#00ff00" textLength="499.2" lengthAdjust="spacingAndGlyphs">docs(readme): drop the &quot;most tested&quot; claim from the opening line</text>
     <text x="818" y="189" font-size="13" fill="#00a000" text-anchor="end">Dec  7</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
     <text x="22" y="210" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#00a000">175b815</text>
-    <text x="100" y="210" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="210" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(release): remove the empty changeset that blocks the 1.24.0 pu…</text>
-    <text x="818" y="210" font-size="13" fill="#00a000" text-anchor="end">Dec  1</text>
+    <text x="37.6" y="210" font-size="13" fill="#00a000">58d7251</text>
+    <text x="100" y="210" font-size="13" fill="#00ffff">(northguild.dev)</text>
+    <text x="232.6" y="210" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">Raster favicons, manifest, fuller title and description, asset cac…</text>
+    <text x="818" y="210" font-size="13" fill="#00a000" text-anchor="end">Dec  7</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
     <text x="22" y="231" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#00a000">1ca9aca</text>
+    <text x="37.6" y="231" font-size="13" fill="#00a000">175b815</text>
     <text x="100" y="231" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="231" font-size="13" fill="#00ff00" textLength="452.4" lengthAdjust="spacingAndGlyphs">fix(release): wait for the pack artifact before publishing</text>
+    <text x="232.6" y="231" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(release): remove the empty changeset that blocks the 1.24.0 pu…</text>
     <text x="818" y="231" font-size="13" fill="#00a000" text-anchor="end">Dec  1</text>
   </g>
   <g class="end"><text x="22" y="272" font-size="13" fill="#00a000">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#00ff00"/></g>

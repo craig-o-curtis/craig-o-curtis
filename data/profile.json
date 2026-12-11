@@ -544,7 +544,7 @@
   ],
   "contributions": {
     "start": "2025-12-07",
-    "total": 3280,
+    "total": 3296,
     "counts": [
       0,
       1,
@@ -914,7 +914,8 @@
       33,
       28,
       42,
-      53
+      53,
+      16
     ],
     "levels": [
       0,
@@ -1285,7 +1286,8 @@
       2,
       2,
       2,
-      3
+      3,
+      1
     ]
   },
   "submissions": [
@@ -1296,7 +1298,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31758
+      "stars": 31761
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1310,6 +1312,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 608,
+      "sha": "a00e9d8",
+      "title": "feat(dox): slides revisit, Deck 0 and the /slides/ index (DOX-G21)",
+      "date": "2026-12-11T10:05:14Z",
+      "url": "https://github.com/northguild/gmt/pull/608"
+    },
     {
       "repo": "northguild/gmt",
       "number": 623,
@@ -1365,14 +1375,6 @@
       "title": "fix(release): remove the empty changeset that blocks the 1.24.0 publish",
       "date": "2026-12-01T15:04:16Z",
       "url": "https://github.com/northguild/gmt/pull/602"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 601,
-      "sha": "1ca9aca",
-      "title": "fix(release): wait for the pack artifact before publishing",
-      "date": "2026-12-01T14:27:41Z",
-      "url": "https://github.com/northguild/gmt/pull/601"
     }
   ]
 }
