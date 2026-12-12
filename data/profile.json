@@ -544,7 +544,7 @@
   ],
   "contributions": {
     "start": "2025-12-07",
-    "total": 3300,
+    "total": 3317,
     "counts": [
       0,
       1,
@@ -915,7 +915,8 @@
       28,
       42,
       53,
-      20
+      19,
+      18
     ],
     "levels": [
       0,
@@ -1287,6 +1288,7 @@
       2,
       2,
       3,
+      1,
       1
     ]
   },
@@ -1298,7 +1300,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31764
+      "stars": 31775
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1312,6 +1314,30 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 631,
+      "sha": "4e2a3a9",
+      "title": "fix(release): check the Intent registry and stop the calendar record test failing on a version bump",
+      "date": "2026-12-12T14:01:39Z",
+      "url": "https://github.com/northguild/gmt/pull/631"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 629,
+      "sha": "b4b330f",
+      "title": "feat(core): name the first Node release of each line the whole suite passes on (CORE-127)",
+      "date": "2026-12-12T12:28:24Z",
+      "url": "https://github.com/northguild/gmt/pull/629"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 628,
+      "sha": "7e50ce3",
+      "title": "feat(dox): cite every source on the US clock-change page and compute its figures with gmt (DOX-G23)",
+      "date": "2026-12-12T10:49:13Z",
+      "url": "https://github.com/northguild/gmt/pull/628"
+    },
     {
       "repo": "northguild/gmt",
       "number": 608,
@@ -1351,30 +1377,6 @@
       "title": "chore(canary): stop timed native-suite rows flapping, record each fix release on its filing (CNRY-2)",
       "date": "2026-12-09T10:48:06Z",
       "url": "https://github.com/northguild/gmt/pull/607"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 603,
-      "sha": "af441be",
-      "title": "docs(readme): drop the \"most tested\" claim from the opening line",
-      "date": "2026-12-07T13:03:29Z",
-      "url": "https://github.com/northguild/gmt/pull/603"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 30,
-      "sha": "58d7251",
-      "title": "Raster favicons, manifest, fuller title and description, asset caching",
-      "date": "2026-12-07T11:59:39Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/30"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 602,
-      "sha": "175b815",
-      "title": "fix(release): remove the empty changeset that blocks the 1.24.0 publish",
-      "date": "2026-12-01T15:04:16Z",
-      "url": "https://github.com/northguild/gmt/pull/602"
     }
   ]
 }
