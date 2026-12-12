@@ -5,8 +5,8 @@
       "lastRelease": "2026-11-30T20:49:55Z"
     },
     "@northguild/gmt": {
-      "version": "1.25.0",
-      "lastRelease": "2026-12-10T21:00:23Z"
+      "version": "1.26.0",
+      "lastRelease": "2026-12-12T18:36:44Z"
     }
   },
   "gmt": {
@@ -37,6 +37,12 @@
     "commands": 10
   },
   "releases": [
+    {
+      "repo": "northguild/gmt",
+      "name": "@northguild/gmt@1.26.0",
+      "url": "https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.26.0",
+      "date": "2026-12-12T18:36:44Z"
+    },
     {
       "repo": "northguild/gmt",
       "name": "@northguild/gmt@1.25.0",
@@ -544,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-07",
-    "total": 3317,
+    "total": 3322,
     "counts": [
       0,
       1,
@@ -916,7 +922,7 @@
       42,
       53,
       19,
-      18
+      23
     ],
     "levels": [
       0,
@@ -1300,7 +1306,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31775
+      "stars": 31779
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1314,6 +1320,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 630,
+      "sha": "f869cd0",
+      "title": "release: v1.26.0",
+      "date": "2026-12-12T18:33:03Z",
+      "url": "https://github.com/northguild/gmt/pull/630"
+    },
     {
       "repo": "northguild/gmt",
       "number": 631,
@@ -1369,14 +1383,6 @@
       "title": "feat(core): read and build a date's calendar fields",
       "date": "2026-12-10T11:35:16Z",
       "url": "https://github.com/northguild/gmt/pull/612"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 607,
-      "sha": "0875f97",
-      "title": "chore(canary): stop timed native-suite rows flapping, record each fix release on its filing (CNRY-2)",
-      "date": "2026-12-09T10:48:06Z",
-      "url": "https://github.com/northguild/gmt/pull/607"
     }
   ]
 }
