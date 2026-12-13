@@ -549,16 +549,9 @@
     }
   ],
   "contributions": {
-    "start": "2025-12-07",
-    "total": 3322,
+    "start": "2025-12-14",
+    "total": 3323,
     "counts": [
-      0,
-      1,
-      2,
-      1,
-      2,
-      1,
-      0,
       0,
       0,
       3,
@@ -922,17 +915,11 @@
       42,
       53,
       19,
-      23
+      23,
+      1
     ],
     "levels": [
       0,
-      1,
-      1,
-      1,
-      1,
-      1,
-      0,
-      0,
       0,
       1,
       1,
@@ -1294,6 +1281,7 @@
       2,
       2,
       3,
+      1,
       1,
       1
     ]
@@ -1306,7 +1294,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31779
+      "stars": 31789
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1316,10 +1304,18 @@
       "state": "merged",
       "opened": "2026-11-14T19:50:12Z",
       "merged": "2026-11-15T09:05:45Z",
-      "stars": 200
+      "stars": 201
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 635,
+      "sha": "7a1e06e",
+      "title": "fix(canary): the week-year sweep skips islamic and islamic-rgsa",
+      "date": "2026-12-13T11:03:52Z",
+      "url": "https://github.com/northguild/gmt/pull/635"
+    },
     {
       "repo": "northguild/gmt",
       "number": 630,
@@ -1375,14 +1371,6 @@
       "title": "feat(core): compute chinese and dangi dates that match Temporal on every machine (CORE-117)",
       "date": "2026-12-10T20:30:54Z",
       "url": "https://github.com/northguild/gmt/pull/622"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 612,
-      "sha": "9f8166f",
-      "title": "feat(core): read and build a date's calendar fields",
-      "date": "2026-12-10T11:35:16Z",
-      "url": "https://github.com/northguild/gmt/pull/612"
     }
   ]
 }
