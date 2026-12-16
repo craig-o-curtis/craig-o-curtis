@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 80786,
-    "functions": 788,
-    "executions": 2423580,
+    "tests": 81724,
+    "functions": 802,
+    "executions": 2451720,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -31,7 +31,7 @@
       "26"
     ],
     "locales": 17,
-    "namespaces": 21
+    "namespaces": 22
   },
   "worktree": {
     "commands": 10
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-14",
-    "total": 3316,
+    "total": 3320,
     "counts": [
       0,
       0,
@@ -918,6 +918,7 @@
       23,
       1,
       0,
+      4,
       0
     ],
     "levels": [
@@ -1287,6 +1288,7 @@
       1,
       1,
       0,
+      1,
       0
     ]
   },
@@ -1298,7 +1300,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31818
+      "stars": 31820
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1312,6 +1314,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 632,
+      "sha": "1469fac",
+      "title": "feat(core): add Julian and Revised Julian calendar dates, and four Dox tools to explore them (CORE-118)",
+      "date": "2026-12-15T21:49:31Z",
+      "url": "https://github.com/northguild/gmt/pull/632"
+    },
     {
       "repo": "northguild/gmt",
       "number": 635,
@@ -1367,14 +1377,6 @@
       "title": "release: v1.25.0",
       "date": "2026-12-10T20:56:54Z",
       "url": "https://github.com/northguild/gmt/pull/623"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 622,
-      "sha": "bee3647",
-      "title": "feat(core): compute chinese and dangi dates that match Temporal on every machine (CORE-117)",
-      "date": "2026-12-10T20:30:54Z",
-      "url": "https://github.com/northguild/gmt/pull/622"
     }
   ]
 }
