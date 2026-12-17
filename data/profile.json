@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 81724,
+    "tests": 82651,
     "functions": 802,
-    "executions": 2451720,
+    "executions": 2479530,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 17,
+    "locales": 22,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-14",
-    "total": 3327,
+    "total": 3333,
     "counts": [
       0,
       0,
@@ -920,7 +920,7 @@
       0,
       4,
       7,
-      0
+      6
     ],
     "levels": [
       0,
@@ -1291,7 +1291,7 @@
       0,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1302,7 +1302,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31828
+      "stars": 31833
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1316,6 +1316,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 640,
+      "sha": "79689a7",
+      "title": "fix(core): keep zero-width joiners, read native digits in pattern parsers, test 22 locales (CORE-126)",
+      "date": "2026-12-17T12:14:18Z",
+      "url": "https://github.com/northguild/gmt/pull/640"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 641,
+      "sha": "66b1a81",
+      "title": "fix(dox): plate values wrap, shared readout and scan builders, browser holds fit the cores",
+      "date": "2026-12-17T11:43:34Z",
+      "url": "https://github.com/northguild/gmt/pull/641"
+    },
     {
       "repo": "northguild/gmt",
       "number": 639,
@@ -1363,22 +1379,6 @@
       "title": "feat(core): name the first Node release of each line the whole suite passes on (CORE-127)",
       "date": "2026-12-12T12:28:24Z",
       "url": "https://github.com/northguild/gmt/pull/629"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 628,
-      "sha": "7e50ce3",
-      "title": "feat(dox): cite every source on the US clock-change page and compute its figures with gmt (DOX-G23)",
-      "date": "2026-12-12T10:49:13Z",
-      "url": "https://github.com/northguild/gmt/pull/628"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 608,
-      "sha": "a00e9d8",
-      "title": "feat(dox): slides revisit, Deck 0 and the /slides/ index (DOX-G21)",
-      "date": "2026-12-11T10:05:14Z",
-      "url": "https://github.com/northguild/gmt/pull/608"
     }
   ]
 }
