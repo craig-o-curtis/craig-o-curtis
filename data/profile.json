@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 82743,
+    "tests": 82749,
     "functions": 802,
-    "executions": 2482290,
+    "executions": 2482470,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-14",
-    "total": 3336,
+    "total": 3338,
     "counts": [
       0,
       0,
@@ -921,7 +921,7 @@
       4,
       7,
       9,
-      0
+      2
     ],
     "levels": [
       0,
@@ -1293,7 +1293,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1304,7 +1304,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31843
+      "stars": 31848
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1318,6 +1318,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 644,
+      "sha": "dcbd6c6",
+      "title": "test(canary): chinese and dangi text tests hold on every host",
+      "date": "2026-12-18T08:05:36Z",
+      "url": "https://github.com/northguild/gmt/pull/644"
+    },
     {
       "repo": "northguild/gmt",
       "number": 643,
@@ -1373,14 +1381,6 @@
       "title": "release: v1.26.0",
       "date": "2026-12-12T18:33:03Z",
       "url": "https://github.com/northguild/gmt/pull/630"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 631,
-      "sha": "4e2a3a9",
-      "title": "fix(release): check the Intent registry and stop the calendar record test failing on a version bump",
-      "date": "2026-12-12T14:01:39Z",
-      "url": "https://github.com/northguild/gmt/pull/631"
     }
   ]
 }
