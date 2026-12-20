@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 82749,
-    "functions": 802,
-    "executions": 2482470,
+    "tests": 83143,
+    "functions": 807,
+    "executions": 2494290,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 22,
+    "locales": 23,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3338,
+    "total": 3342,
     "counts": [
       0,
       1,
@@ -916,7 +916,7 @@
       9,
       1,
       1,
-      0
+      4
     ],
     "levels": [
       0,
@@ -1283,7 +1283,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1294,7 +1294,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31865
+      "stars": 31872
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1308,6 +1308,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 646,
+      "sha": "c92ca19",
+      "title": "feat(core): Armenian calendar dates",
+      "date": "2026-12-20T15:00:51Z",
+      "url": "https://github.com/northguild/gmt/pull/646"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 647,
+      "sha": "0db7595",
+      "title": "feat(canary): a failed CLDR sweep leg opens the rolling canary issue (CNRY-4)",
+      "date": "2026-12-20T13:26:59Z",
+      "url": "https://github.com/northguild/gmt/pull/647"
+    },
     {
       "repo": "northguild/gmt",
       "number": 644,
@@ -1355,22 +1371,6 @@
       "title": "feat(core): add Julian and Revised Julian calendar dates, and four Dox tools to explore them (CORE-118)",
       "date": "2026-12-15T21:49:31Z",
       "url": "https://github.com/northguild/gmt/pull/632"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 635,
-      "sha": "7a1e06e",
-      "title": "fix(canary): the week-year sweep skips islamic and islamic-rgsa",
-      "date": "2026-12-13T11:03:52Z",
-      "url": "https://github.com/northguild/gmt/pull/635"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 630,
-      "sha": "f869cd0",
-      "title": "release: v1.26.0",
-      "date": "2026-12-12T18:33:03Z",
-      "url": "https://github.com/northguild/gmt/pull/630"
     }
   ]
 }

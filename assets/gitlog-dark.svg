@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="310" viewBox="0 0 852 310" role="img" aria-labelledby="title">
-<title id="title">Recently merged at @northguild, newest first: gmt: test(canary): chinese and dangi text tests hold on every host (Dec 18); gmt: fix(core): interval lengths and relative text work at the first and last date (Dec 17); gmt: fix(core): keep zero-width joiners, read native digits in pattern parsers, test 22 locales (CORE-126) (Dec 17); gmt: fix(dox): plate values wrap, shared readout and scan builders, browser holds fit the cores (Dec 17); gmt: feat(dox): Deck 0 tells one story from Date bugs to GMT (Dec 16); gmt: feat(core): add Julian and Revised Julian calendar dates, and four Dox tools to explore them (CORE-118) (Dec 15); gmt: fix(canary): the week-year sweep skips islamic and islamic-rgsa (Dec 13); gmt: release: v1.26.0 (Dec 12).</title>
+<title id="title">Recently merged at @northguild, newest first: gmt: feat(core): Armenian calendar dates (Dec 20); gmt: feat(canary): a failed CLDR sweep leg opens the rolling canary issue (CNRY-4) (Dec 20); gmt: test(canary): chinese and dangi text tests hold on every host (Dec 18); gmt: fix(core): interval lengths and relative text work at the first and last date (Dec 17); gmt: fix(core): keep zero-width joiners, read native digits in pattern parsers, test 22 locales (CORE-126) (Dec 17); gmt: fix(dox): plate values wrap, shared readout and scan builders, browser holds fit the cores (Dec 17); gmt: feat(dox): Deck 0 tells one story from Date bugs to GMT (Dec 16); gmt: feat(core): add Julian and Revised Julian calendar dates, and four Dox tools to explore them (CORE-118) (Dec 15).</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -29,59 +29,59 @@
   <text class="comment" x="318.4" y="54" font-size="13" fill="#008000"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
     <text x="22" y="84" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#00a000">dcbd6c6</text>
+    <text x="37.6" y="84" font-size="13" fill="#00a000">c92ca19</text>
     <text x="100" y="84" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="84" font-size="13" fill="#00ff00" textLength="475.8" lengthAdjust="spacingAndGlyphs">test(canary): chinese and dangi text tests hold on every host</text>
-    <text x="818" y="84" font-size="13" fill="#00a000" text-anchor="end">Dec 18</text>
+    <text x="146.8" y="84" font-size="13" fill="#00ff00" textLength="273" lengthAdjust="spacingAndGlyphs">feat(core): Armenian calendar dates</text>
+    <text x="818" y="84" font-size="13" fill="#00a000" text-anchor="end">Dec 20</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
     <text x="22" y="105" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#00a000">bd50b6b</text>
+    <text x="37.6" y="105" font-size="13" fill="#00a000">0db7595</text>
     <text x="100" y="105" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="105" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">fix(core): interval lengths and relative text work at the first and last date</text>
-    <text x="818" y="105" font-size="13" fill="#00a000" text-anchor="end">Dec 17</text>
+    <text x="146.8" y="105" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">feat(canary): a failed CLDR sweep leg opens the rolling canary issue (CNRY-4)</text>
+    <text x="818" y="105" font-size="13" fill="#00a000" text-anchor="end">Dec 20</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
     <text x="22" y="126" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#00a000">79689a7</text>
+    <text x="37.6" y="126" font-size="13" fill="#00a000">dcbd6c6</text>
     <text x="100" y="126" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="126" font-size="13" fill="#00ff00" textLength="608.4" lengthAdjust="spacingAndGlyphs">fix(core): keep zero-width joiners, read native digits in pattern parsers, te…</text>
-    <text x="818" y="126" font-size="13" fill="#00a000" text-anchor="end">Dec 17</text>
+    <text x="146.8" y="126" font-size="13" fill="#00ff00" textLength="475.8" lengthAdjust="spacingAndGlyphs">test(canary): chinese and dangi text tests hold on every host</text>
+    <text x="818" y="126" font-size="13" fill="#00a000" text-anchor="end">Dec 18</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
     <text x="22" y="147" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#00a000">66b1a81</text>
+    <text x="37.6" y="147" font-size="13" fill="#00a000">bd50b6b</text>
     <text x="100" y="147" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="147" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">fix(dox): plate values wrap, shared readout and scan builders, browser holds…</text>
+    <text x="146.8" y="147" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">fix(core): interval lengths and relative text work at the first and last date</text>
     <text x="818" y="147" font-size="13" fill="#00a000" text-anchor="end">Dec 17</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
     <text x="22" y="168" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#00a000">54af447</text>
+    <text x="37.6" y="168" font-size="13" fill="#00a000">79689a7</text>
     <text x="100" y="168" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="168" font-size="13" fill="#00ff00" textLength="429" lengthAdjust="spacingAndGlyphs">feat(dox): Deck 0 tells one story from Date bugs to GMT</text>
-    <text x="818" y="168" font-size="13" fill="#00a000" text-anchor="end">Dec 16</text>
+    <text x="146.8" y="168" font-size="13" fill="#00ff00" textLength="608.4" lengthAdjust="spacingAndGlyphs">fix(core): keep zero-width joiners, read native digits in pattern parsers, te…</text>
+    <text x="818" y="168" font-size="13" fill="#00a000" text-anchor="end">Dec 17</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
     <text x="22" y="189" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#00a000">1469fac</text>
+    <text x="37.6" y="189" font-size="13" fill="#00a000">66b1a81</text>
     <text x="100" y="189" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="189" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">feat(core): add Julian and Revised Julian calendar dates, and four Dox tools…</text>
-    <text x="818" y="189" font-size="13" fill="#00a000" text-anchor="end">Dec 15</text>
+    <text x="146.8" y="189" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">fix(dox): plate values wrap, shared readout and scan builders, browser holds…</text>
+    <text x="818" y="189" font-size="13" fill="#00a000" text-anchor="end">Dec 17</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
     <text x="22" y="210" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#00a000">7a1e06e</text>
+    <text x="37.6" y="210" font-size="13" fill="#00a000">54af447</text>
     <text x="100" y="210" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="210" font-size="13" fill="#00ff00" textLength="491.4" lengthAdjust="spacingAndGlyphs">fix(canary): the week-year sweep skips islamic and islamic-rgsa</text>
-    <text x="818" y="210" font-size="13" fill="#00a000" text-anchor="end">Dec 13</text>
+    <text x="146.8" y="210" font-size="13" fill="#00ff00" textLength="429" lengthAdjust="spacingAndGlyphs">feat(dox): Deck 0 tells one story from Date bugs to GMT</text>
+    <text x="818" y="210" font-size="13" fill="#00a000" text-anchor="end">Dec 16</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
     <text x="22" y="231" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#00a000">f869cd0</text>
+    <text x="37.6" y="231" font-size="13" fill="#00a000">1469fac</text>
     <text x="100" y="231" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="146.8" y="231" font-size="13" fill="#00ff00" textLength="124.8" lengthAdjust="spacingAndGlyphs">release: v1.26.0</text>
-    <text x="818" y="231" font-size="13" fill="#00a000" text-anchor="end">Dec 12</text>
+    <text x="146.8" y="231" font-size="13" fill="#00ff00" textLength="600.6" lengthAdjust="spacingAndGlyphs">feat(core): add Julian and Revised Julian calendar dates, and four Dox tools…</text>
+    <text x="818" y="231" font-size="13" fill="#00a000" text-anchor="end">Dec 15</text>
   </g>
   <g class="end"><text x="22" y="272" font-size="13" fill="#00a000">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#00ff00"/></g>
 </g>
