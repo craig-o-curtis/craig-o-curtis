@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 83143,
-    "functions": 807,
-    "executions": 2494290,
+    "tests": 83725,
+    "functions": 814,
+    "executions": 2511750,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3336,
+    "total": 3346,
     "counts": [
       0,
       1,
@@ -917,7 +917,7 @@
       1,
       1,
       5,
-      0
+      10
     ],
     "levels": [
       0,
@@ -1285,7 +1285,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1296,7 +1296,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31870
+      "stars": 31875
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1310,6 +1310,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 648,
+      "sha": "a846042",
+      "title": "feat(core): Baháʼí calendar dates and three Dox tools (CORE-124)",
+      "date": "2026-12-21T13:29:42Z",
+      "url": "https://github.com/northguild/gmt/pull/648"
+    },
     {
       "repo": "northguild/gmt",
       "number": 646,
@@ -1365,14 +1373,6 @@
       "title": "feat(dox): Deck 0 tells one story from Date bugs to GMT",
       "date": "2026-12-16T18:04:07Z",
       "url": "https://github.com/northguild/gmt/pull/639"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 632,
-      "sha": "1469fac",
-      "title": "feat(core): add Julian and Revised Julian calendar dates, and four Dox tools to explore them (CORE-118)",
-      "date": "2026-12-15T21:49:31Z",
-      "url": "https://github.com/northguild/gmt/pull/632"
     }
   ]
 }
