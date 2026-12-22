@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="310" viewBox="0 0 852 310" role="img" aria-labelledby="title">
-<title id="title">Recently merged at @northguild, newest first: northguild.dev: fix(site): sky info panel fits a laptop screen and hides what is behind it (Dec 22); gmt: fix(dox): clear the weekly Dox gate failures in contrast and WebKit (Dec 21); worktree: fix(ci): pass the Cloudflare secrets to the release-time docs deploy (Dec 21); gmt: feat(core): Vietnamese lunar calendar dates (Dec 21); northguild.dev: Sponsor heart in the header, and FUNDING.yml (Dec 21); gmt: feat(dox): sponsor heart in the header, and FUNDING.yml (Dec 21); worktree: feat(docs): sponsor heart in the header, and FUNDING.yml (Dec 21); gmt: feat(core): Baháʼí calendar dates and three Dox tools (CORE-124) (Dec 21).</title>
+<title id="title">Recently merged at @northguild, newest first: gmt: feat(core): Maya calendar dates (Dec 22); gmt: feat(core): Burmese calendar dates and four Dox tools (CORE-122) (Dec 22); northguild.dev: fix(site): sky info panel fits a laptop screen and hides what is behind it (Dec 22); gmt: fix(dox): clear the weekly Dox gate failures in contrast and WebKit (Dec 21); worktree: fix(ci): pass the Cloudflare secrets to the release-time docs deploy (Dec 21); gmt: feat(core): Vietnamese lunar calendar dates (Dec 21); northguild.dev: Sponsor heart in the header, and FUNDING.yml (Dec 21); gmt: feat(dox): sponsor heart in the header, and FUNDING.yml (Dec 21).</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -29,58 +29,58 @@
   <text class="comment" x="318.4" y="54" font-size="13" fill="#008000"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
     <text x="22" y="84" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#00a000">0b0a662</text>
-    <text x="100" y="84" font-size="13" fill="#00ffff">(northguild.dev)</text>
-    <text x="232.6" y="84" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): sky info panel fits a laptop screen and hides what is b…</text>
+    <text x="37.6" y="84" font-size="13" fill="#00a000">2cca202</text>
+    <text x="100" y="84" font-size="13" fill="#00ffff">(gmt)</text>
+    <text x="232.6" y="84" font-size="13" fill="#00ff00" textLength="241.8" lengthAdjust="spacingAndGlyphs">feat(core): Maya calendar dates</text>
     <text x="818" y="84" font-size="13" fill="#00a000" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
     <text x="22" y="105" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#00a000">727b49e</text>
+    <text x="37.6" y="105" font-size="13" fill="#00a000">01e6873</text>
     <text x="100" y="105" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="105" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(dox): clear the weekly Dox gate failures in contrast and WebKit</text>
-    <text x="818" y="105" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
+    <text x="232.6" y="105" font-size="13" fill="#00ff00" textLength="499.2" lengthAdjust="spacingAndGlyphs">feat(core): Burmese calendar dates and four Dox tools (CORE-122)</text>
+    <text x="818" y="105" font-size="13" fill="#00a000" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
     <text x="22" y="126" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#00a000">90b318c</text>
-    <text x="100" y="126" font-size="13" fill="#00ffff">(worktree)</text>
-    <text x="232.6" y="126" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(ci): pass the Cloudflare secrets to the release-time docs depl…</text>
-    <text x="818" y="126" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
+    <text x="37.6" y="126" font-size="13" fill="#00a000">0b0a662</text>
+    <text x="100" y="126" font-size="13" fill="#00ffff">(northguild.dev)</text>
+    <text x="232.6" y="126" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): sky info panel fits a laptop screen and hides what is b…</text>
+    <text x="818" y="126" font-size="13" fill="#00a000" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
     <text x="22" y="147" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#00a000">1e93a39</text>
+    <text x="37.6" y="147" font-size="13" fill="#00a000">727b49e</text>
     <text x="100" y="147" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="147" font-size="13" fill="#00ff00" textLength="335.4" lengthAdjust="spacingAndGlyphs">feat(core): Vietnamese lunar calendar dates</text>
+    <text x="232.6" y="147" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(dox): clear the weekly Dox gate failures in contrast and WebKit</text>
     <text x="818" y="147" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
     <text x="22" y="168" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#00a000">787f8df</text>
-    <text x="100" y="168" font-size="13" fill="#00ffff">(northguild.dev)</text>
-    <text x="232.6" y="168" font-size="13" fill="#00ff00" textLength="343.2" lengthAdjust="spacingAndGlyphs">Sponsor heart in the header, and FUNDING.yml</text>
+    <text x="37.6" y="168" font-size="13" fill="#00a000">90b318c</text>
+    <text x="100" y="168" font-size="13" fill="#00ffff">(worktree)</text>
+    <text x="232.6" y="168" font-size="13" fill="#00ff00" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(ci): pass the Cloudflare secrets to the release-time docs depl…</text>
     <text x="818" y="168" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
     <text x="22" y="189" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#00a000">258a6f7</text>
+    <text x="37.6" y="189" font-size="13" fill="#00a000">1e93a39</text>
     <text x="100" y="189" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="189" font-size="13" fill="#00ff00" textLength="429" lengthAdjust="spacingAndGlyphs">feat(dox): sponsor heart in the header, and FUNDING.yml</text>
+    <text x="232.6" y="189" font-size="13" fill="#00ff00" textLength="335.4" lengthAdjust="spacingAndGlyphs">feat(core): Vietnamese lunar calendar dates</text>
     <text x="818" y="189" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
     <text x="22" y="210" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#00a000">a4712b1</text>
-    <text x="100" y="210" font-size="13" fill="#00ffff">(worktree)</text>
-    <text x="232.6" y="210" font-size="13" fill="#00ff00" textLength="436.8" lengthAdjust="spacingAndGlyphs">feat(docs): sponsor heart in the header, and FUNDING.yml</text>
+    <text x="37.6" y="210" font-size="13" fill="#00a000">787f8df</text>
+    <text x="100" y="210" font-size="13" fill="#00ffff">(northguild.dev)</text>
+    <text x="232.6" y="210" font-size="13" fill="#00ff00" textLength="343.2" lengthAdjust="spacingAndGlyphs">Sponsor heart in the header, and FUNDING.yml</text>
     <text x="818" y="210" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
     <text x="22" y="231" font-size="13" fill="#00ff00">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#00a000">a846042</text>
+    <text x="37.6" y="231" font-size="13" fill="#00a000">258a6f7</text>
     <text x="100" y="231" font-size="13" fill="#00ffff">(gmt)</text>
-    <text x="232.6" y="231" font-size="13" fill="#00ff00" textLength="499.2" lengthAdjust="spacingAndGlyphs">feat(core): Baháʼí calendar dates and three Dox tools (CORE-124)</text>
+    <text x="232.6" y="231" font-size="13" fill="#00ff00" textLength="429" lengthAdjust="spacingAndGlyphs">feat(dox): sponsor heart in the header, and FUNDING.yml</text>
     <text x="818" y="231" font-size="13" fill="#00a000" text-anchor="end">Dec 21</text>
   </g>
   <g class="end"><text x="22" y="272" font-size="13" fill="#00a000">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#00ff00"/></g>
