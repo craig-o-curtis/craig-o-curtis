@@ -917,7 +917,8 @@
       1,
       1,
       5,
-      23
+      23,
+      0
     ],
     "levels": [
       0,
@@ -1285,7 +1286,8 @@
       1,
       1,
       1,
-      1
+      1,
+      0
     ]
   },
   "submissions": [
@@ -1296,7 +1298,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31877
+      "stars": 31878
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
