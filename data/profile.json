@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 85272,
-    "functions": 831,
-    "executions": 2558160,
+    "tests": 86167,
+    "functions": 837,
+    "executions": 2585010,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3389,
+    "total": 3392,
     "counts": [
       0,
       1,
@@ -919,7 +919,7 @@
       5,
       23,
       29,
-      1
+      4
     ],
     "levels": [
       0,
@@ -1300,7 +1300,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31894
+      "stars": 31906
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1314,6 +1314,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 661,
+      "sha": "bd79ac8",
+      "title": "feat(core): Japanese lunisolar dates and rokuyō",
+      "date": "2026-12-23T12:44:08Z",
+      "url": "https://github.com/northguild/gmt/pull/661"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 660,
+      "sha": "978b60e",
+      "title": "ci: Dox browser tests in four shards, and overrides for the new dependency advisories",
+      "date": "2026-12-23T06:06:38Z",
+      "url": "https://github.com/northguild/gmt/pull/660"
+    },
     {
       "repo": "northguild/gmt",
       "number": 658,
@@ -1361,22 +1377,6 @@
       "title": "feat(core): Vietnamese lunar calendar dates",
       "date": "2026-12-21T17:43:09Z",
       "url": "https://github.com/northguild/gmt/pull/649"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 32,
-      "sha": "787f8df",
-      "title": "Sponsor heart in the header, and FUNDING.yml",
-      "date": "2026-12-21T16:41:02Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/32"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 651,
-      "sha": "258a6f7",
-      "title": "feat(dox): sponsor heart in the header, and FUNDING.yml",
-      "date": "2026-12-21T16:01:35Z",
-      "url": "https://github.com/northguild/gmt/pull/651"
     }
   ]
 }
