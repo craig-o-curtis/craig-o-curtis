@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 86167,
-    "functions": 837,
-    "executions": 2585010,
+    "tests": 87615,
+    "functions": 852,
+    "executions": 2628450,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 25,
+    "locales": 27,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3392,
+    "total": 3398,
     "counts": [
       0,
       1,
@@ -919,7 +919,7 @@
       5,
       23,
       29,
-      4
+      10
     ],
     "levels": [
       0,
@@ -1300,7 +1300,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31906
+      "stars": 31911
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1314,6 +1314,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 663,
+      "sha": "7ffab32",
+      "title": "feat(core): Thai, Lao and Khmer lunar calendar dates",
+      "date": "2026-12-23T16:19:38Z",
+      "url": "https://github.com/northguild/gmt/pull/663"
+    },
     {
       "repo": "northguild/gmt",
       "number": 661,
@@ -1369,14 +1377,6 @@
       "title": "fix(ci): pass the Cloudflare secrets to the release-time docs deploy",
       "date": "2026-12-21T18:01:42Z",
       "url": "https://github.com/northguild/worktree/pull/397"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 649,
-      "sha": "1e93a39",
-      "title": "feat(core): Vietnamese lunar calendar dates",
-      "date": "2026-12-21T17:43:09Z",
-      "url": "https://github.com/northguild/gmt/pull/649"
     }
   ]
 }
