@@ -31,7 +31,7 @@
 -->
 
 <a href="https://northguild.github.io/run-cv/">
-  <img src="assets/hero.svg" width="100%" alt="A green-screen mainframe terminal types npx run-cv craig and prints: Craig Curtis. Frontend Architect, Full-Stack Engineer, Mandarin Linguist. Tools other developers build on, building at @northguild.">
+  <img src="assets/hero.svg" width="100%" alt="A green-screen mainframe terminal types npx run-cv craig and prints: Craig Curtis, of House Curtis. Codesmith, Keeper of Time, Mandarin Linguist. I forge the tools other developers build on. A few embers rise off the name as it lands.">
 </a>
 
 <!-- keys:start -->
@@ -43,17 +43,25 @@
 </p>
 <!-- keys:end -->
 
-## Frontend Architect · Full-Stack Engineer · Mandarin Linguist
+<p align="center"><b>工欲善其事，必先利其器</b></p>
 
-**前端架构师 · 全栈工程师 · 中文语言专家**
+## Codesmith · Keeper of Time · Mandarin Linguist
 
-I build the software other developers build on, and everything on this page is the proof. gmt is a date and time library with 75,000+ tests that never touches `Date`. worktree is a Git CLI that coding agents can drive. The docs sites render on the GPU in shaders I wrote, and their assistants answer by running the library's own code. Even this page builds itself: zero dependencies, every image hand-drawn SVG, checked in headless Chrome before it ships.
+**代码铸匠 · 时间的守护者 · 中文语言专家**
 
-我写的是别的开发者拿来搭东西的软件，这一页上的所有东西都是证据。gmt 是一个有 75,000 多个测试、完全不碰 `Date` 的日期时间库。worktree 是一个编程代理也能直接驱动的 Git CLI。文档站在 GPU 上实时渲染，着色器是我自己写的；站里的助手靠运行库本身的代码来回答问题。连这个页面都是自己生成的：零依赖，每张图都是手写的 SVG，发布前先在无头 Chrome 里逐一检查。
+I forge the tools other developers build on, and everything on this page is the proof. gmt keeps time for JavaScript: a date and time library with 75,000+ tests that never touches `Date`. worktree is a Git CLI that coding agents can drive. The docs sites render on the GPU in shaders I wrote, and their assistants answer by running the library's own code. Even this page builds itself: zero dependencies, every image hand-drawn SVG, checked in headless Chrome before it ships.
 
-I also read, write and speak Mandarin at a professional level. A language with no spaces, no tenses and everything riding on context is good practice for reading a codebase nobody documented. A chengyu a day, and what it means at a keyboard:
+我锻造的是别的开发者拿来搭东西的工具，这一页上的所有东西都是证据。gmt 替 JavaScript 守护时间：一个有 75,000 多个测试、完全不碰 `Date` 的日期时间库。worktree 是一个编程代理也能直接驱动的 Git CLI。文档站在 GPU 上实时渲染，着色器是我自己写的；站里的助手靠运行库本身的代码来回答问题。连这个页面都是自己生成的：零依赖，每张图都是手写的 SVG，发布前先在无头 Chrome 里逐一检查。
 
-我的中文听说读写都达到专业水平。中文不分词、没有时态，意思全靠上下文；读惯了中文，再读一份没人写文档的代码库，也就不觉得难了。每天一个成语，以及它在键盘前的意思：
+I also read, write and speak Mandarin at a professional level. A language with no spaces, no tenses and everything riding on context is good practice for reading a codebase nobody documented. And Confucius wrote my job description 2,500 years ago:
+
+我的中文听说读写都达到专业水平。中文不分词、没有时态，意思全靠上下文；读惯了中文，再读一份没人写文档的代码库，也就不觉得难了。而我这份工作的说明，孔子两千五百年前就写好了：
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motto-dark.svg"><img src="assets/motto-light.svg" width="100%" alt="My motto, 工欲善其事，必先利其器 (gōng yù shàn qí shì, bì xiān lì qí qì) from Confucius's Analects, writing itself in once in real stroke order: a craftsman who would do good work must first sharpen the tools. So I sharpen tools for a living: the libraries and CLIs other developers work with."></picture>
+
+Plus a chengyu a day, and what it means at a keyboard:
+
+外加每天一个成语，以及它在键盘前的意思：
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/idiom-dark.svg"><img src="assets/idiom-light.svg" width="100%" alt="Today's chengyu, a four-character Chinese idiom, writing itself on a practice grid in real stroke order, first in Simplified and then in Traditional, with its pinyin, a word-for-word gloss and what it means for software."></picture>
 
@@ -61,7 +69,7 @@ I also read, write and speak Mandarin at a professional level. A language with n
 
 <p align="center"><code>npx run-cv craig</code> · <a href="https://northguild.github.io/run-cv/">Run it in the browser · 在浏览器里运行</a></p>
 
-## What I'm building at [@northguild](https://github.com/northguild) · 我在 @northguild 做的东西
+## From the forge at [@northguild](https://github.com/northguild) · 出自 @northguild 的锻造台
 
 Open source, published to npm, with a release most weeks. The figures on these cards are pulled live every hour through the day.
 
@@ -100,34 +108,6 @@ Open source, published to npm, with a release most weeks. The figures on these c
 | [gmt](https://github.com/northguild/gmt) | [`@northguild/gmt@1.26.0`](https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.26.0) | 2026-12-12 | 11 |
 | [worktree](https://github.com/northguild/worktree) | [`v3.2.0`](https://github.com/northguild/worktree/releases/tag/v3.2.0) | 2026-11-30 | 8 |
 <!-- releases:end -->
-
-### Pop quiz
-
-Where I'm from, under purple rain.
-
-随堂测验：我的家乡，就在紫雨之下。
-
-<!-- guide:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/guide-dark.svg"><img src="assets/guide-light.svg" width="100%" alt="Pop quiz: Craig is from the hometown of the artist who gave the world “Purple Rain.”"></picture>
-
-<p align="center">
-  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-a-dark.svg"><img src="assets/answer-a-light.svg" width="48%" alt="Answer A: Detroit"></picture></a>
-  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-b-dark.svg"><img src="assets/answer-b-light.svg" width="48%" alt="Answer B: Minneapolis"></picture></a>
-  <br>
-  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-c-dark.svg"><img src="assets/answer-c-light.svg" width="48%" alt="Answer C: Chicago"></picture></a>
-  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-d-dark.svg"><img src="assets/answer-d-light.svg" width="48%" alt="Answer D: Memphis"></picture></a>
-</p>
-
-<details>
-<summary><b>Answer · 答案</b></summary>
-<br>
-
-**Minneapolis.** Prince’s hometown, and mine. The purple rain falling on the skyline above is for him.
-
-**明尼阿波利斯。**王子（Prince）的家乡，也是我的家乡。上面天际线上落下的紫雨，是献给他的。
-
-</details>
-<!-- guide:end -->
 
 <a href="https://craig-o-curtis.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" width="100%" alt="There's more at craig-o-curtis.github.io: my portfolio, an interactive dashboard of my work, stack, open source and agent workflows, over Helsinki's skyline from the harbour. Its field guide asks 12 questions, and each right answer unlocks a skin, a scene or a synth track. Still locked: Mainframe, Retro 82, Solid, Rain and NorthGuild."></picture></a>
 
@@ -180,7 +160,43 @@ A decade of production code lives in employers' private repositories. What's pub
 
 </details>
 
-### Awesome lists · 精选列表
+<details>
+<summary><b>Pop quiz · 随堂测验</b></summary>
+<br>
+
+### Pop quiz
+
+Where I'm from, under purple rain.
+
+随堂测验：我的家乡，就在紫雨之下。
+
+<!-- guide:start -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/guide-dark.svg"><img src="assets/guide-light.svg" width="100%" alt="Pop quiz: Craig is from the hometown of the artist who gave the world “Purple Rain.”"></picture>
+
+<p align="center">
+  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-a-dark.svg"><img src="assets/answer-a-light.svg" width="48%" alt="Answer A: Detroit"></picture></a>
+  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-b-dark.svg"><img src="assets/answer-b-light.svg" width="48%" alt="Answer B: Minneapolis"></picture></a>
+  <br>
+  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-c-dark.svg"><img src="assets/answer-c-light.svg" width="48%" alt="Answer C: Chicago"></picture></a>
+  <a href="#pop-quiz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/answer-d-dark.svg"><img src="assets/answer-d-light.svg" width="48%" alt="Answer D: Memphis"></picture></a>
+</p>
+
+<details>
+<summary><b>Answer · 答案</b></summary>
+<br>
+
+**Minneapolis.** Prince’s hometown, and mine. The purple rain falling on the skyline above is for him.
+
+**明尼阿波利斯。**王子（Prince）的家乡，也是我的家乡。上面天际线上落下的紫雨，是献给他的。
+
+</details>
+<!-- guide:end -->
+
+</details>
+
+<details>
+<summary><b>Awesome lists · 精选列表</b></summary>
+<br>
 
 This page is up for a place in curated lists of GitHub profile READMEs. The status below refreshes every hour through the day.
 
@@ -191,6 +207,8 @@ This page is up for a place in curated lists of GitHub profile READMEs. The stat
 | --- | ---: | --- | --- |
 | [roypriyanshu02/awesome-github-profile-readme](https://github.com/roypriyanshu02/awesome-github-profile-readme) | 203 | Dynamic | [Listed since 2026-11-15](https://github.com/roypriyanshu02/awesome-github-profile-readme/pull/137) |
 <!-- lists:end -->
+
+</details>
 
 ### Contributions · 贡献
 
