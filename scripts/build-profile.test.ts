@@ -33,6 +33,7 @@ import {
 import { IDIOMS, idiomOfTheDay, medianLength, renderIdiom, strokesOf } from "./lib/idioms.ts";
 import { keysMarkdown, keyWidth, renderKey } from "./lib/keys.ts";
 import { renderHero } from "./lib/hero.ts";
+import { MOTTO, renderMotto } from "./lib/motto.ts";
 import { DARK, esc, LIGHT } from "./lib/theme.ts";
 import { tinyBitmap } from "./lib/tiny.ts";
 import { HELSINKI_DARK, HELSINKI_LIGHT, renderPortfolio } from "./lib/portfolio.ts";
@@ -251,7 +252,7 @@ describe("cards", () => {
 });
 
 describe("renderHero", () => {
-  const svg = renderHero({ command: "npx run-cv craig", name: "CRAIG", roles: "A & B", tagline: "t" });
+  const svg = renderHero({ command: "npx run-cv craig", name: "CRAIG", subtitle: "OF HOUSE", roles: "A & B", tagline: "t" });
   it("escapes text", () => {
     assert.match(svg, /A &amp; B/);
   });
@@ -261,6 +262,30 @@ describe("renderHero", () => {
   it("has square corners and lock brackets", () => {
     assert.doesNotMatch(svg, /rx=/);
     assert.match(svg, /class="lock"/);
+  });
+  it("lets the embers rise once, end unseen and stay out of the still frame", () => {
+    assert.match(svg, /<g class="motion-only" fill="[^"]+" filter="url\(#glow\)"><rect class="ember0"/);
+    for (const [, n, end] of svg.matchAll(/@keyframes ember(\d) \{.*100% \{ opacity: (\d)/g)) assert.equal(end, "0", `ember${n}`);
+    assert.doesNotMatch(svg, /\.ember\d \{[^}]*infinite/);
+  });
+});
+
+describe("renderMotto", () => {
+  const svg = renderMotto(MOTTO, DARK);
+  it("has strokes for every character but the comma, and draws the comma itself", () => {
+    for (const ch of MOTTO.hanzi) if (ch !== "，") assert.ok(strokesOf(ch, "simplified").strokes.length > 0, ch);
+    assert.equal(svg.match(/<rect x="[\d.]+" y="54" width="64"/g)?.length, 10);
+  });
+  it("writes each stroke once, in order, in the ember accent, and never loops", () => {
+    assert.match(svg, new RegExp(`\\.st \\{ fill: none; stroke: ${DARK.accent};`));
+    assert.doesNotMatch(svg, /infinite/);
+    const starts = [...svg.matchAll(/animation: m\d+s\d+ [\d.]+s cubic-bezier\([^)]+\) ([\d.]+)s both/g)].map((m) => Number(m[1]));
+    assert.ok(starts.length > 50);
+    assert.deepEqual(starts, [...starts].sort((a, b) => a - b));
+  });
+  it("says what it is and where it's from", () => {
+    assert.match(svg, /<title id="title">Motto: 工欲善其事，必先利其器, gōng yù/);
+    assert.match(svg, /Analects/);
   });
 });
 

@@ -20,6 +20,7 @@ import { guideMarkdown, LETTERS, QUIZ, RAIN_DARK, RAIN_LIGHT, renderAnswer, rend
 import { renderHero } from "./lib/hero.ts";
 import { idiomOfTheDay, renderIdiom } from "./lib/idioms.ts";
 import { type Key, keysMarkdown, keyWidth, renderKey } from "./lib/keys.ts";
+import { MOTTO, renderMotto } from "./lib/motto.ts";
 import { HELSINKI_DARK, HELSINKI_LIGHT, type PortfolioInput, renderPortfolio } from "./lib/portfolio.ts";
 import { renderTip, type TipInput } from "./lib/tip.ts";
 import { DARK, LIGHT } from "./lib/theme.ts";
@@ -219,8 +220,9 @@ async function main() {
       renderHero({
         command: "npx run-cv craig",
         name: "CRAIG CURTIS",
-        roles: "Frontend Architect · Full-Stack Engineer · Mandarin Linguist",
-        tagline: "Tools other developers build on — building at @northguild",
+        subtitle: "OF HOUSE CURTIS",
+        roles: "Codesmith · Keeper of Time · Mandarin Linguist",
+        tagline: "I forge the tools other developers build on.",
       }),
     ),
   ];
@@ -239,6 +241,7 @@ async function main() {
   const idiom = idiomOfTheDay();
   for (const [theme, palette] of [["dark", DARK], ["light", LIGHT]] as const) {
     writes.push(writeFile(path.join(ASSETS, `idiom-${theme}.svg`), renderIdiom(idiom, palette)));
+    writes.push(writeFile(path.join(ASSETS, `motto-${theme}.svg`), renderMotto(MOTTO, palette)));
     KEYS.forEach((k, i) => writes.push(writeFile(path.join(ASSETS, `key-${k.slug}-${theme}.svg`), renderKey(k, i + 1, kw, palette))));
   }
   for (const [theme, rain] of [["dark", RAIN_DARK], ["light", RAIN_LIGHT]] as const) {
@@ -261,7 +264,7 @@ async function main() {
   await writeFile(README, next);
 
   console.log(
-    `profile built: hero, terminal, portfolio, ${KEYS.length} keys, ${Object.keys(cards(snapshot)).length} cards, git log, city, quiz, chengyu (${idiom.hanzi}), × 2 themes; ${snapshot.releases.length} releases, ${snapshot.submissions?.length ?? 0} list submissions`,
+    `profile built: hero, motto, terminal, portfolio, ${KEYS.length} keys, ${Object.keys(cards(snapshot)).length} cards, git log, city, quiz, chengyu (${idiom.hanzi}), × 2 themes; ${snapshot.releases.length} releases, ${snapshot.submissions?.length ?? 0} list submissions`,
   );
 }
 
