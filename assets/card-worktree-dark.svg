@@ -52,7 +52,7 @@
   <line class="tick" x1="38.2" y1="169" x2="38.2" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:0.58s"/>
   <line class="tick" x1="38.3" y1="169" x2="38.3" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:0.58s"/>
   <line class="tick" x1="38.4" y1="169" x2="38.4" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:0.58s"/>
-  <g class="tick" style="animation-delay:0.59s"><line x1="40.8" y1="154" x2="40.8" y2="178" stroke="#00ff00" stroke-width="2"/><text x="40.8" y="150" font-size="10" font-weight="700" fill="#00ffff" text-anchor="middle">v1</text></g>
+  <g class="tick" style="animation-delay:0.59s"><line x1="40.8" y1="154" x2="40.8" y2="178" stroke="#00ff00" stroke-width="2"/><text x="40.8" y="150" font-size="10" font-weight="700" fill="#ff9f43" text-anchor="middle">v1</text></g>
   <line class="tick" x1="50.5" y1="169" x2="50.5" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:0.63s"/>
   <line class="tick" x1="59.7" y1="169" x2="59.7" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:0.67s"/>
   <line class="tick" x1="80.0" y1="169" x2="80.0" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:0.76s"/>
@@ -67,16 +67,16 @@
   <line class="tick" x1="281.8" y1="169" x2="281.8" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:1.63s"/>
   <line class="tick" x1="282.0" y1="169" x2="282.0" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:1.63s"/>
   <line class="tick" x1="283.3" y1="169" x2="283.3" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:1.64s"/>
-  <g class="tick" style="animation-delay:1.75s"><line x1="308.8" y1="154" x2="308.8" y2="178" stroke="#00ff00" stroke-width="2"/><text x="308.8" y="150" font-size="10" font-weight="700" fill="#00ffff" text-anchor="middle">v2</text></g>
+  <g class="tick" style="animation-delay:1.75s"><line x1="308.8" y1="154" x2="308.8" y2="178" stroke="#00ff00" stroke-width="2"/><text x="308.8" y="150" font-size="10" font-weight="700" fill="#ff9f43" text-anchor="middle">v2</text></g>
   <line class="tick" x1="309.2" y1="169" x2="309.2" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:1.75s"/>
   <line class="tick" x1="313.1" y1="169" x2="313.1" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:1.77s"/>
   <line class="tick" x1="326.5" y1="169" x2="326.5" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:1.83s"/>
-  <g class="tick" style="animation-delay:1.96s"><line x1="358.6" y1="154" x2="358.6" y2="178" stroke="#00ff00" stroke-width="2"/><text x="358.6" y="150" font-size="10" font-weight="700" fill="#00ffff" text-anchor="middle">v3</text></g>
+  <g class="tick" style="animation-delay:1.96s"><line x1="358.6" y1="154" x2="358.6" y2="178" stroke="#00ff00" stroke-width="2"/><text x="358.6" y="150" font-size="10" font-weight="700" fill="#ff9f43" text-anchor="middle">v3</text></g>
   <line class="tick" x1="380.1" y1="169" x2="380.1" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:2.06s"/>
   <line class="tick" x1="382.7" y1="169" x2="382.7" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:2.07s"/>
   <line class="tick" x1="389.8" y1="169" x2="389.8" y2="178" stroke="#00a000" stroke-width="1.5" style="animation-delay:2.10s"/>
-  <circle class="pulse motion-only" cx="389.8" cy="178" r="3" fill="none" stroke="#00ffff"/>
-  <circle class="tick" cx="389.8" cy="178" r="3" fill="#00ffff" style="animation-delay:2.20s"/>
+  <circle class="pulse motion-only" cx="389.8" cy="178" r="3" fill="none" stroke="#ff9f43"/>
+  <circle class="tick" cx="389.8" cy="178" r="3" fill="#ff9f43" style="animation-delay:2.20s"/>
   <text x="20" y="212" font-size="10.5" fill="#00a000" opacity=".85">release history</text>
   <text x="390" y="212" font-size="10.5" fill="#00a000" opacity=".85" text-anchor="end">npx @northguild/worktree</text>
 </g>

@@ -25,7 +25,7 @@
   <text x="20" y="114" font-size="12.5" fill="#00a000">ask›</text>
   <text x="57.5" y="114" font-size="12.5" fill="#00ff00" textLength="270" lengthAdjust="spacing">what's one month after Jan 31, 2024?</text>
   <rect class="typing motion-only" x="57.5" y="98" width="280" height="24" fill="#0d0d0d"/>
-  <text class="r1" x="20" y="142" font-size="12.5" fill="#00a000">  → <tspan fill="#00ffff">addDate(&quot;2024-01-31&quot;, { months: 1 })</tspan></text>
+  <text class="r1" x="20" y="142" font-size="12.5" fill="#00a000">  → <tspan fill="#ff9f43">addDate(&quot;2024-01-31&quot;, { months: 1 })</tspan></text>
   <text class="r2" x="20" y="166" font-size="12.5" fill="#00ff00">  &quot;2024-02-29&quot;  ← clamped, leap year</text>
   <text x="20" y="212" font-size="10.5" fill="#00a000" opacity=".85">northguild.dev/gmt/dox</text>
   <text x="390" y="212" font-size="10.5" fill="#00a000" opacity=".85" text-anchor="end">ask it anything</text>

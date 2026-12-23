@@ -69,7 +69,7 @@
   <rect class="cell" x="292.8" y="181" width="28.4" height="10" fill="#0b5d1e" opacity=".8" style="animation-delay:1.31s"/>
   <rect class="cell" x="325.2" y="181" width="28.4" height="10" fill="#0b5d1e" opacity=".8" style="animation-delay:1.41s"/>
   <rect class="cell" x="357.6" y="181" width="28.4" height="10" fill="#0b5d1e" opacity=".8" style="animation-delay:1.52s"/>
-  <rect class="sweep motion-only" x="64.0" y="153" width="32.4" height="40" fill="none" stroke="#006d77" stroke-width="1.5"/>
+  <rect class="sweep motion-only" x="64.0" y="153" width="32.4" height="40" fill="none" stroke="#a34700" stroke-width="1.5"/>
   <text x="20" y="212" font-size="10.5" fill="#3f7a4f" opacity=".85">10 time zones × 3 Node versions</text>
   <text x="390" y="212" font-size="10.5" fill="#3f7a4f" opacity=".85" text-anchor="end">25 locales</text>
 </g>

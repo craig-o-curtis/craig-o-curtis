@@ -1,5 +1,6 @@
 // Palettes follow run-cv's terminal theme (northguild/run-cv src/styles/theme.ts and
-// scripts/pdf-gen/styles/themes/terminal/variables.css), so the profile and the CV read as one thing.
+// scripts/pdf-gen/styles/themes/terminal/variables.css), so the profile and the CV read as one thing. The
+// one departure is the accent: forge ember in place of run-cv's cyan, for the codesmith on the hero.
 
 export interface Palette {
   bg: string;
@@ -18,7 +19,7 @@ export const DARK: Palette = {
   text: "#00ff00",
   dim: "#00a000",
   faint: "#003300",
-  accent: "#00ffff",
+  accent: "#ff9f43",
 };
 
 // The same screen on paper: dark greens on a pale green ground, for GitHub's light theme.
@@ -29,7 +30,8 @@ export const LIGHT: Palette = {
   text: "#0b5d1e",
   dim: "#3f7a4f",
   faint: "#d3ebd3",
-  accent: "#006d77",
+  // 5.8:1 on bg, 5.3:1 on bar.
+  accent: "#a34700",
 };
 
 // An SVG shown through <img> cannot load web fonts, so this is a stack of fonts the viewer already has.
