@@ -19,17 +19,17 @@
 }
 </style>
 <g transform="translate(6 6)">
-  <rect width="840" height="136" fill="#0d0d0d"/>
-  <rect width="840" height="28" fill="#001a00"/>
-  <text x="14" y="19" font-size="11.5" fill="#00a000" letter-spacing="1">TERMINAL ── RUN-CV</text>
-  <text x="826" y="19" font-size="11.5" fill="#00a000" text-anchor="end" letter-spacing="1">READY <tspan class="blink" fill="#00ff00">●</tspan></text>
-  <text class="comment" x="22" y="56" font-size="14" fill="#00a000"># My CV/resume runs in your terminal, in a green-screen mainframe UI.</text>
-  <text x="22" y="90" font-size="18" fill="#00a000">$</text>
-  <text x="43.6" y="90" font-size="18" font-weight="700" fill="#00ff00" textLength="172.8" lengthAdjust="spacing">npx run-cv craig</text>
-  <rect class="typing motion-only" x="43.6" y="70" width="183.6" height="28" fill="#0d0d0d"/>
-  <g class="follow"><rect class="blink" x="221.8" y="76" width="10.8" height="18" fill="#00ff00"/></g>
-  <text class="note" x="22" y="120" font-size="13" fill="#00a000">No terminal handy? Click to run it in the browser →</text>
+  <rect width="840" height="136" fill="#111214"/>
+  <rect width="840" height="28" fill="#181b22"/>
+  <text x="14" y="19" font-size="11.5" fill="#c2bcae" letter-spacing="1">TERMINAL ── RUN-CV</text>
+  <text x="826" y="19" font-size="11.5" fill="#c2bcae" text-anchor="end" letter-spacing="1">READY <tspan class="blink" fill="#9db7d6">●</tspan></text>
+  <text class="comment" x="22" y="56" font-size="14" fill="#c2bcae"># My CV/resume runs in your terminal, in a green-screen mainframe UI.</text>
+  <text x="22" y="90" font-size="18" fill="#c2bcae">$</text>
+  <text x="43.6" y="90" font-size="18" font-weight="700" fill="#9db7d6" textLength="172.8" lengthAdjust="spacing">npx run-cv craig</text>
+  <rect class="typing motion-only" x="43.6" y="70" width="183.6" height="28" fill="#111214"/>
+  <g class="follow"><rect class="blink" x="221.8" y="76" width="10.8" height="18" fill="#9db7d6"/></g>
+  <text class="note" x="22" y="120" font-size="13" fill="#c2bcae">No terminal handy? Click to run it in the browser →</text>
 </g>
-<rect x="6" y="6" width="840" height="136" fill="none" stroke="#008000" stroke-width="1.5"/>
-<path class="lock" d="M1.25 19.25 V1.25 H19.25 M832.75 1.25 H850.75 V19.25 M850.75 128.75 V146.75 H832.75 M19.25 146.75 H1.25 V128.75" fill="none" stroke="#00ff00" stroke-width="2.5" stroke-linecap="square"/>
+<rect x="6" y="6" width="840" height="136" fill="none" stroke="#4a4c52" stroke-width="1.5"/>
+<path class="lock" d="M1.25 19.25 V1.25 H19.25 M832.75 1.25 H850.75 V19.25 M850.75 128.75 V146.75 H832.75 M19.25 146.75 H1.25 V128.75" fill="none" stroke="#9db7d6" stroke-width="2.5" stroke-linecap="square"/>
 </svg>

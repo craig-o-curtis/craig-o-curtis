@@ -102,7 +102,7 @@ export const lights: Director = ({ p, c, columns }) => {
     // A crescent, lit on the west.
     const r = MOON_R;
     behind = `<rect class="tint" x="0" y="44" width="100%" height="${246 - 44}" fill="url(#dusk)"/>
-  <g class="moon"><path d="M0 ${-r}A${r} ${r} 0 1 0 0 ${r}A${f(r * 0.75)} ${r} 0 1 1 0 ${-r}Z" fill="${c.windows[3]}" opacity=".85" filter="url(#glow)"/></g>`;
+  <g class="moon"><path d="M0 ${-r}A${r} ${r} 0 1 0 0 ${r}A${f(r * 0.75)} ${r} 0 1 1 0 ${-r}Z" fill="${c.moon}" opacity=".9" filter="url(#glow)"/></g>`;
     defs = `<linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c.windows[1]}" stop-opacity="0"/><stop offset="1" stop-color="${c.windows[1]}" stop-opacity=".8"/></linearGradient>`;
   } else {
     sky = [

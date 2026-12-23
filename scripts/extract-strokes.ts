@@ -1,6 +1,6 @@
 // Writes scripts/lib/strokes.ts: the strokes of every character the idioms use, in writing order, each as its
 // outline and its median (the line the brush follows), for Simplified and for Traditional. Run it after adding
-// an idiom with a new character:
+// an idiom with a new character, or after changing the motto:
 //
 //   curl -sLO https://raw.githubusercontent.com/parsimonhi/animCJK/master/graphicsZhHans.txt
 //   curl -sLO https://raw.githubusercontent.com/parsimonhi/animCJK/master/graphicsZhHant.txt
@@ -21,6 +21,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { IDIOMS, VARIANT_LABELS } from "./lib/idioms.ts";
+import { MOTTO } from "./lib/motto.ts";
 
 interface Graphic {
   character: string;
@@ -50,7 +51,8 @@ function pick(ch: string, order: Array<[string, Map<string, Graphic>]>): [Graphi
   throw new Error(`no stroke data for ${ch}`);
 }
 
-const simplified = [...new Set([...IDIOMS.flatMap((i) => [...i.hanzi]), ...VARIANT_LABELS.simplified])].sort();
+const motto = [...MOTTO.hanzi].filter((ch) => ch !== "，");
+const simplified = [...new Set([...IDIOMS.flatMap((i) => [...i.hanzi]), ...VARIANT_LABELS.simplified, ...motto])].sort();
 const traditional = [...new Set([...IDIOMS.flatMap((i) => [...i.traditional]), ...VARIANT_LABELS.traditional])].sort();
 
 const sRows = simplified.map((ch) => entry(ch, ...pick(ch, [["animCJK zh-Hans", hans], ["Make Me a Hanzi", mmah]])));

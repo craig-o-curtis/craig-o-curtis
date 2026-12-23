@@ -1,5 +1,6 @@
-// Palettes follow run-cv's terminal theme (northguild/run-cv src/styles/theme.ts and
-// scripts/pdf-gen/styles/themes/terminal/variables.css), so the profile and the CV read as one thing.
+// Palettes follow the portfolio panel's (HELSINKI_DARK and HELSINKI_LIGHT in portfolio.ts, after
+// craig-o-curtis.github.io), so every panel on the page reads as one thing: the portfolio's blue for the HUD,
+// its cream for the words, and its gold signal for the accent, the forge's ember.
 
 export interface Palette {
   bg: string;
@@ -12,24 +13,26 @@ export interface Palette {
 }
 
 export const DARK: Palette = {
-  bg: "#0d0d0d",
-  bar: "#001a00",
-  border: "#008000",
-  text: "#00ff00",
-  dim: "#00a000",
-  faint: "#003300",
-  accent: "#00ffff",
+  bg: "#111214",
+  bar: "#181b22",
+  border: "#4a4c52",
+  text: "#9db7d6",
+  dim: "#c2bcae",
+  faint: "#25272d",
+  accent: "#e0b15c",
 };
 
-// The same screen on paper: dark greens on a pale green ground, for GitHub's light theme.
+// The portfolio panel's light palette, for GitHub's light theme: deep blue and ink on warm paper, a dark gold.
 export const LIGHT: Palette = {
-  bg: "#f4fbf4",
-  bar: "#e3f3e3",
-  border: "#2e7d32",
-  text: "#0b5d1e",
-  dim: "#3f7a4f",
-  faint: "#d3ebd3",
-  accent: "#006d77",
+  bg: "#f6f4ef",
+  bar: "#ece8df",
+  border: "#8a8375",
+  // 7.4:1 on bg, 6.6:1 on bar.
+  text: "#2a5180",
+  dim: "#48443c",
+  faint: "#e0dcd2",
+  // 6.3:1 on bg, 5.7:1 on bar.
+  accent: "#7a5200",
 };
 
 // An SVG shown through <img> cannot load web fonts, so this is a stack of fonts the viewer already has.

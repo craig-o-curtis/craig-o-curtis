@@ -119,7 +119,7 @@ function wrap(text: string, max: number): string[] {
 }
 
 /** Places a 1024 glyph box (y up, baseline 900) with its top-left at (x, y), `size` px square. */
-const place = (x: number, y: number, size: number) => {
+export const place = (x: number, y: number, size: number) => {
   const k = size / 1024;
   return `translate(${x.toFixed(2)} ${y.toFixed(2)}) scale(${k.toFixed(5)} ${(-k).toFixed(5)}) translate(0 -900)`;
 };
