@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="422" height="232" viewBox="0 0 422 232" role="img" aria-labelledby="title">
-<title id="title">gmt v1.26.0: Give Me Temporal. Date &amp; time for JS/TS, built on TC39 Temporal. Never touches Date. 86,167 tests, 2.59M test runs, 837 functions.</title>
+<title id="title">gmt v1.26.0: Give Me Temporal. Date &amp; time for JS/TS, built on TC39 Temporal. Never touches Date. 87,615 tests, 2.63M test runs, 852 functions.</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -20,11 +20,11 @@
   <text x="356.8" y="37.5" font-size="12" fill="#2a5180" text-anchor="middle">v1.26.0</text>
   <text x="20" y="62" font-size="12.5" fill="#48443c">Give Me Temporal. Date &amp; time for JS/TS,</text>
   <text x="20" y="79" font-size="12.5" fill="#48443c">built on TC39 Temporal. Never touches Date.</text>
-  <text x="20" y="112" font-size="19" font-weight="700" fill="#2a5180">86,167</text>
+  <text x="20" y="112" font-size="19" font-weight="700" fill="#2a5180">87,615</text>
   <text x="20" y="130" font-size="11" fill="#48443c">tests</text>
-  <text x="143.33333333333331" y="112" font-size="19" font-weight="700" fill="#2a5180">2.59M</text>
+  <text x="143.33333333333331" y="112" font-size="19" font-weight="700" fill="#2a5180">2.63M</text>
   <text x="143.33333333333331" y="130" font-size="11" fill="#48443c">test runs</text>
-  <text x="266.66666666666663" y="112" font-size="19" font-weight="700" fill="#2a5180">837</text>
+  <text x="266.66666666666663" y="112" font-size="19" font-weight="700" fill="#2a5180">852</text>
   <text x="266.66666666666663" y="130" font-size="11" fill="#48443c">functions</text>
   <text x="80.2" y="150" font-size="8.5" fill="#48443c" text-anchor="middle">NIU</text>
   <text x="112.6" y="150" font-size="8.5" fill="#48443c" text-anchor="middle">NY</text>
@@ -71,7 +71,7 @@
   <rect class="cell" x="357.6" y="181" width="28.4" height="10" fill="#2a5180" opacity=".8" style="animation-delay:1.52s"/>
   <rect class="sweep motion-only" x="64.0" y="153" width="32.4" height="40" fill="none" stroke="#7a5200" stroke-width="1.5"/>
   <text x="20" y="212" font-size="10.5" fill="#48443c" opacity=".85">10 time zones × 3 Node versions</text>
-  <text x="390" y="212" font-size="10.5" fill="#48443c" opacity=".85" text-anchor="end">25 locales</text>
+  <text x="390" y="212" font-size="10.5" fill="#48443c" opacity=".85" text-anchor="end">27 locales</text>
 </g>
 <rect x="6" y="6" width="410" height="220" fill="none" stroke="#8a8375" stroke-width="1.5"/>
 <path class="lock" d="M1.25 17.25 V1.25 H17.25 M404.75 1.25 H420.75 V17.25 M420.75 214.75 V230.75 H404.75 M17.25 230.75 H1.25 V214.75" fill="none" stroke="#2a5180" stroke-width="2.5" stroke-linecap="square"/>
