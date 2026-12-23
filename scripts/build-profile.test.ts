@@ -289,7 +289,7 @@ describe("renderMotto", () => {
     assert.ok(last < comma && comma < next, `${last} < ${comma} < ${next}`);
   });
   it("says what it is and where it's from", () => {
-    assert.match(svg, /<title id="title">Motto: 工欲善其事，必先利其器, gōng yù/);
+    assert.match(svg, /<title id="title">Words of power: 工欲善其事，必先利其器, gōng yù/);
     assert.match(svg, /Analects/);
   });
 });

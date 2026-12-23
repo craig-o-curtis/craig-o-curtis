@@ -57,7 +57,7 @@ I also read, write and speak Mandarin at a professional level. A language with n
 
 我的中文听说读写都达到专业水平。中文不分词、没有时态，意思全靠上下文；读惯了中文，再读一份没人写文档的代码库，也就不觉得难了。而我这份工作的说明，孔子两千五百年前就写好了：
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motto-dark.svg"><img src="assets/motto-light.svg" width="100%" alt="My motto, 工欲善其事，必先利其器 (gōng yù shàn qí shì, bì xiān lì qí qì) from Confucius's Analects, writing itself in once in real stroke order: a craftsman who would do good work must first sharpen the tools. So I sharpen the tools: the libraries and CLIs other developers work with."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motto-dark.svg"><img src="assets/motto-light.svg" width="100%" alt="Words of power: 工欲善其事，必先利其器 (gōng yù shàn qí shì, bì xiān lì qí qì) from Confucius's Analects, writing itself in once in real stroke order: a craftsman who would do good work must first sharpen the tools. So I sharpen the tools: the libraries and CLIs other developers work with."></picture>
 
 Plus a chengyu a day, and what it means at a keyboard:
 

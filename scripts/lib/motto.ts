@@ -84,11 +84,12 @@ export function renderMotto(motto: Motto, p: Palette): string {
   const maxChars = Math.floor((W - 2 * PAD) / (14 * ADVANCE));
   if (motto.meaning.length > maxChars) throw new Error(`motto meaning too long for the panel: ${motto.meaning}`);
 
-  const label = "[ MOTTO ]";
+  const label = "[ WORDS OF POWER ]";
+  const labelEnd = PAD + label.length * 13 * ADVANCE + 2 * label.length + 12;
   const gloss = TOP + CELL + 36;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W + 2 * GUTTER}" height="${H + 2 * GUTTER}" viewBox="0 0 ${W + 2 * GUTTER} ${H + 2 * GUTTER}" role="img" aria-labelledby="title">
-<title id="title">${esc(`Motto: ${motto.hanzi}, ${motto.pinyin}. “${motto.literal}.” ${motto.source}. ${motto.meaning} The characters write themselves in once, stroke by stroke.`)}</title>
+<title id="title">${esc(`Words of power: ${motto.hanzi}, ${motto.pinyin}. “${motto.literal}.” ${motto.source}. ${motto.meaning} The characters write themselves in once, stroke by stroke.`)}</title>
 <style>
   text { font-family: ${FONT}; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -105,7 +106,7 @@ export function renderMotto(motto: Motto, p: Palette): string {
 <g transform="translate(${GUTTER} ${GUTTER})">
   <rect width="${W}" height="${H}" fill="${p.bg}"/>
   <text x="${PAD}" y="34" font-size="13" font-weight="700" letter-spacing="2" fill="${p.accent}">${esc(label)}</text>
-  <line x1="${PAD + 118}" y1="29.5" x2="${W - PAD}" y2="29.5" stroke="${p.faint}" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="${labelEnd.toFixed(1)}" y1="29.5" x2="${W - PAD}" y2="29.5" stroke="${p.faint}" stroke-width="1.5" stroke-dasharray="4 4"/>
   <g fill="none" stroke="${p.faint}" stroke-width="1">${grid.join("")}</g>
   <g filter="url(#glow)">${cells.join("")}</g>
   <g class="gloss">
