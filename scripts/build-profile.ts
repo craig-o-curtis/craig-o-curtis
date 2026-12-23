@@ -219,8 +219,8 @@ async function main() {
       path.join(ASSETS, "hero.svg"),
       renderHero({
         command: "npx run-cv craig",
-        name: "CRAIG CURTIS",
-        subtitle: "OF HOUSE CURTIS",
+        name: ["CRAIG", "CURTIS"],
+        between: ["OF", "HOUSE"],
         roles: "Codesmith · Keeper of Time · Mandarin Linguist",
         tagline: "I forge the tools other developers build on.",
       }),

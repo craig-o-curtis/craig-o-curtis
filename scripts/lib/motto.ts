@@ -22,7 +22,7 @@ export const MOTTO: Motto = {
   hanzi: "工欲善其事，必先利其器",
   pinyin: "gōng yù shàn qí shì, bì xiān lì qí qì",
   literal: "A craftsman who would do good work must first sharpen the tools",
-  meaning: "So I sharpen tools for a living: the libraries and CLIs other developers work with.",
+  meaning: "So I sharpen the tools: the libraries and CLIs other developers work with.",
   source: "Confucius, Analects, book 15",
 };
 
@@ -55,9 +55,12 @@ export function renderMotto(motto: Motto, p: Palette): string {
   const cells: string[] = [];
   [...motto.hanzi].forEach((ch, ci) => {
     if (ch === "，") {
+      // The comma is a pause, not a stroke: it lands in its turn, between the halves.
       const cx = x + COMMA / 2 - 4;
       const cy = TOP + CELL - 16;
-      cells.push(`<circle cx="${cx}" cy="${cy}" r="3.5" fill="${p.accent}"/><path d="M${cx + 2.5} ${cy + 1}q1 7-5 11" fill="none" stroke="${p.accent}" stroke-width="2.5" stroke-linecap="round"/>`);
+      keys.push(`@keyframes comma { from { opacity: 0; } }`);
+      cells.push(`<g style="animation: comma .2s ease-out ${t.toFixed(3)}s both"><circle cx="${cx}" cy="${cy}" r="3.5" fill="${p.accent}"/><path d="M${cx + 2.5} ${cy + 1}q1 7-5 11" fill="none" stroke="${p.accent}" stroke-width="2.5" stroke-linecap="round"/></g>`);
+      t += 0.2 + NEXT_CHAR;
       x += COMMA + GAP;
       return;
     }

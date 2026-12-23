@@ -29,24 +29,28 @@ export interface CityColors {
   far: string;
   /** The street and the tracks along the foot. */
   ground: string;
+  /** gmt's Ice, for the moon. */
+  moon: string;
   night: boolean;
 }
 
 export const CITY_DARK: CityColors = {
-  windows: ["#132013", "#006600", "#00aa00", "#00dd00", "#00ff00"],
-  tower: "#0a120a",
-  backdrop: "#072a0c",
-  far: "#041b07",
-  ground: "#001a00",
+  windows: ["#0b1b24", "#0b4f5f", "#0e7490", "#22d3ee", "#a5f3fc"],
+  tower: "#060e14",
+  backdrop: "#082029",
+  far: "#05141b",
+  ground: "#061018",
+  moon: "#e6f6ff",
   night: true,
 };
 
 export const CITY_LIGHT: CityColors = {
-  windows: ["#eef6ee", "#c6e8c6", "#7fc97f", "#2e9d3e", "#0b5d1e"],
+  windows: ["#eef6f8", "#c4e6ef", "#7cc9dc", "#0891b2", "#0e5566"],
   tower: "#ffffff",
-  backdrop: "#d5e8d5",
-  far: "#e6f1e6",
-  ground: "#e3f3e3",
+  backdrop: "#d6e9ef",
+  far: "#e7f2f5",
+  ground: "#e8f3f6",
+  moon: "#cfeaf2",
   night: false,
 };
 

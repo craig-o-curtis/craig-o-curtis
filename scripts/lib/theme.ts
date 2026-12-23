@@ -1,6 +1,6 @@
-// Palettes follow run-cv's terminal theme (northguild/run-cv src/styles/theme.ts and
-// scripts/pdf-gen/styles/themes/terminal/variables.css), so the profile and the CV read as one thing. The
-// one departure is the accent: forge ember in place of run-cv's cyan, for the codesmith on the hero.
+// Palettes follow gmt's six named roles (northguild/gmt apps/dox/src/styles/gmt-tokens.css: Void, Cyan,
+// Teal, Ice, Signal), so the profile and the northguild docs sites read as one thing: a cyan HUD on the void,
+// with Signal for the accent, the forge's ember against the ice.
 
 export interface Palette {
   bg: string;
@@ -13,25 +13,27 @@ export interface Palette {
 }
 
 export const DARK: Palette = {
-  bg: "#0d0d0d",
-  bar: "#001a00",
-  border: "#008000",
-  text: "#00ff00",
-  dim: "#00a000",
-  faint: "#003300",
-  accent: "#ff9f43",
+  bg: "#03080c",
+  bar: "#061018",
+  border: "#0e7490",
+  text: "#22d3ee",
+  dim: "#98b2be",
+  faint: "#0c2630",
+  // gmt's Signal.
+  accent: "#f5a524",
 };
 
-// The same screen on paper: dark greens on a pale green ground, for GitHub's light theme.
+// gmt's light theme, for GitHub's: deep teal on a pale ice ground, a burnt ember for the accent.
 export const LIGHT: Palette = {
-  bg: "#f4fbf4",
-  bar: "#e3f3e3",
-  border: "#2e7d32",
-  text: "#0b5d1e",
-  dim: "#3f7a4f",
-  faint: "#d3ebd3",
-  // 5.8:1 on bg, 5.3:1 on bar.
-  accent: "#a34700",
+  bg: "#f7fbfc",
+  bar: "#e8f3f6",
+  border: "#0891b2",
+  // 5.1:1 on bg, 4.7:1 on bar.
+  text: "#0e7490",
+  dim: "#4b5b62",
+  faint: "#d5e9ef",
+  // 5.0:1 on bg, 4.6:1 on bar.
+  accent: "#c2410c",
 };
 
 // An SVG shown through <img> cannot load web fonts, so this is a stack of fonts the viewer already has.

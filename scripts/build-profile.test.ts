@@ -252,7 +252,7 @@ describe("cards", () => {
 });
 
 describe("renderHero", () => {
-  const svg = renderHero({ command: "npx run-cv craig", name: "CRAIG", subtitle: "OF HOUSE", roles: "A & B", tagline: "t" });
+  const svg = renderHero({ command: "npx run-cv craig", name: ["CRAIG", "CURTIS"], between: ["OF", "HOUSE"], roles: "A & B", tagline: "t" });
   it("escapes text", () => {
     assert.match(svg, /A &amp; B/);
   });
@@ -282,6 +282,11 @@ describe("renderMotto", () => {
     const starts = [...svg.matchAll(/animation: m\d+s\d+ [\d.]+s cubic-bezier\([^)]+\) ([\d.]+)s both/g)].map((m) => Number(m[1]));
     assert.ok(starts.length > 50);
     assert.deepEqual(starts, [...starts].sort((a, b) => a - b));
+    // The comma lands after 事's last stroke and before 必's first.
+    const comma = Number(svg.match(/animation: comma [\d.]+s ease-out ([\d.]+)s both/)?.[1]);
+    const last = Number(svg.match(/m4s\d+ [\d.]+s cubic-bezier\([^)]+\) ([\d.]+)s both"\/><\/g>/)?.[1]);
+    const next = Number(svg.match(/animation: m6s0 [\d.]+s cubic-bezier\([^)]+\) ([\d.]+)s both/)?.[1]);
+    assert.ok(last < comma && comma < next, `${last} < ${comma} < ${next}`);
   });
   it("says what it is and where it's from", () => {
     assert.match(svg, /<title id="title">Motto: 工欲善其事，必先利其器, gōng yù/);

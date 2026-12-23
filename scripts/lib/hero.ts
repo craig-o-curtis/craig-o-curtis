@@ -1,5 +1,6 @@
-// The header: a green-screen terminal that types `npx run-cv craig` and prints the profile, the name in
-// run-cv's own logo lettering with its rolling green gradient. As the name lands, a few embers rise off it
+// The header: a mainframe terminal that types `npx run-cv craig` and prints the profile, the name in
+// run-cv's own logo lettering with a rolling cyan gradient, and a small "OF HOUSE" stacked in the gap
+// between first name and last. As the name lands, a few embers rise off it
 // once, as off metal on an anvil, and are gone.
 //
 // Every element is drawn in its final state and the CSS animates it *from* hidden (`animation-fill-mode:
@@ -11,15 +12,16 @@ import { tinyBitmap } from "./tiny.ts";
 
 export interface HeroInput {
   command: string;
-  name: string;
-  /** A small line under the name, letter-spaced. */
-  subtitle: string;
+  /** First name and last, in the pixel lettering. */
+  name: [string, string];
+  /** Small lines stacked in the gap between them. */
+  between: string[];
   roles: string;
   tagline: string;
 }
 
 const W = 840;
-const H = 330;
+const H = 300;
 const GUTTER = 8;
 const PAD = 28;
 const SIZE = 16;
@@ -29,9 +31,11 @@ const CW = SIZE * ADVANCE;
 const PX = 16;
 const GAP = 1.5;
 const NAME_TOP = 110;
+/** Blank pixel columns between first name and last, wide enough for the longest `between` line. */
+const NAME_GAP = 5;
 
-// run-cv's App.tsx: these five stops, rotated one place every 150 ms.
-const LOGO_STOPS = ["#00ff00", "#008000", "#003300", "#008000", "#00ff00"];
+// run-cv's App.tsx rotates five stops one place every 150 ms; these are gmt's Cyan, its glow and Teal.
+const LOGO_STOPS = ["#67e8f9", "#22d3ee", "#0e7490", "#22d3ee", "#67e8f9"];
 const LOGO_TICK = 0.15;
 // The gradient rolls a few laps as the name lands, then settles; every lap ends on the all-lit frame.
 const LOGO_LAPS = 4;
@@ -57,11 +61,13 @@ function sparks(width: number, start: number): { css: string; marks: string } {
 }
 
 /**
- * `phase` starts the gradient so that its dark middle stop sits on the first blank column after the
- * first word: the still frame (reduced motion) then shows every letter lit.
+ * `phase` starts the gradient so that its dark middle stop sits in the middle of the gap between the
+ * names: the still frame (reduced motion) then shows every letter lit. `gap` is that middle, in px.
  */
-function nameLogo(name: string): { clip: string; width: number; phase: number } {
-  const bitmap = tinyBitmap(name);
+function nameLogo([first, last]: [string, string]): { clip: string; width: number; phase: number; gap: number } {
+  const a = tinyBitmap(first);
+  const b = tinyBitmap(last);
+  const bitmap = a.map((row, y) => [...row, ...Array<boolean>(NAME_GAP).fill(false), ...b[y]]);
   const rects: string[] = [];
   bitmap.forEach((row, y) => {
     row.forEach((on, x) => {
@@ -69,8 +75,8 @@ function nameLogo(name: string): { clip: string; width: number; phase: number } 
     });
   });
   const cols = bitmap[0]?.length ?? 0;
-  const gap = name.indexOf(" ") === -1 ? cols / 2 : tinyBitmap(name.slice(0, name.indexOf(" "))).at(0)!.length + 1.5;
-  return { clip: rects.join(""), width: cols * PX, phase: PAD + (gap - cols / 2) * PX };
+  const gap = (a[0]?.length ?? 0) + NAME_GAP / 2;
+  return { clip: rects.join(""), width: cols * PX, phase: PAD + (gap - cols / 2) * PX, gap: PAD + gap * PX };
 }
 
 export function renderHero(input: HeroInput): string {
@@ -85,7 +91,7 @@ export function renderHero(input: HeroInput): string {
   const stops = LOGO_STOPS.map((c, i) => `<stop offset="${i / (LOGO_STOPS.length - 1)}" stop-color="${c}"/>`).join("");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W + 2 * GUTTER}" height="${H + 2 * GUTTER}" viewBox="0 0 ${W + 2 * GUTTER} ${H + 2 * GUTTER}" role="img" aria-labelledby="title">
-<title id="title">${esc(`${input.name}, ${input.subtitle.toLowerCase()}: ${input.roles}. ${input.tagline}`)}</title>
+<title id="title">${esc(`${[input.name[0], ...input.between, input.name[1]].join(" ")}: ${input.roles}. ${input.tagline}`)}</title>
 <style>
   text { font-family: ${FONT}; white-space: pre; }
   @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
@@ -136,10 +142,10 @@ export function renderHero(input: HeroInput): string {
   <g filter="url(#glow)">
     <text class="l1" x="${PAD}" y="96" font-size="14" fill="${p.dim}">  resolving profile 'craig' <tspan fill="${p.faint}">................................</tspan> <tspan fill="${p.accent}">OK</tspan></text>
     <g class="l2"><g clip-path="url(#name)"><rect class="roll" x="${PAD}" y="${NAME_TOP}" width="${2 * logo.width}" height="${4 * PX}" fill="url(#logo)"/></g></g>
-    <text class="l2b" x="${PAD + 2}" y="198" font-size="12" fill="${p.dim}" letter-spacing="6">${esc(input.subtitle)}</text>
-    <text class="l3" x="${PAD}" y="232" font-size="${SIZE}" font-weight="700" fill="${p.accent}">${esc(input.roles)}</text>
-    <text class="l4" x="${PAD}" y="258" font-size="14" fill="${p.accent}" opacity=".8">${esc(input.tagline)}</text>
-    <g class="l5"><text x="${PAD}" y="290" font-size="${SIZE}" fill="${p.dim}">$</text><rect class="blink" x="${cmdX}" y="276" width="${CW}" height="18" fill="${p.text}"/></g>
+    <g class="l2b" font-size="12" font-weight="700" fill="${p.dim}" letter-spacing="2" text-anchor="middle">${input.between.map((line, i) => `<text x="${logo.gap + 1}" y="${NAME_TOP + 4 * PX * ((i + 1) / (input.between.length + 1)) + 5}">${esc(line)}</text>`).join("")}</g>
+    <text class="l3" x="${PAD}" y="200" font-size="${SIZE}" font-weight="700" fill="${p.accent}">${esc(input.roles)}</text>
+    <text class="l4" x="${PAD}" y="226" font-size="14" fill="${p.accent}" opacity=".8">${esc(input.tagline)}</text>
+    <g class="l5"><text x="${PAD}" y="258" font-size="${SIZE}" fill="${p.dim}">$</text><rect class="blink" x="${cmdX}" y="244" width="${CW}" height="18" fill="${p.text}"/></g>
   </g>
   <g class="motion-only" fill="${p.accent}" filter="url(#glow)">${embers.marks}</g>
 

@@ -31,7 +31,7 @@
 -->
 
 <a href="https://northguild.github.io/run-cv/">
-  <img src="assets/hero.svg" width="100%" alt="A green-screen mainframe terminal types npx run-cv craig and prints: Craig Curtis, of House Curtis. Codesmith, Keeper of Time, Mandarin Linguist. I forge the tools other developers build on. A few embers rise off the name as it lands.">
+  <img src="assets/hero.svg" width="100%" alt="A mainframe terminal types npx run-cv craig and prints: Craig of House Curtis. Codesmith, Keeper of Time, Mandarin Linguist. I forge the tools other developers build on. A few embers rise off the name as it lands.">
 </a>
 
 <!-- keys:start -->
@@ -57,7 +57,7 @@ I also read, write and speak Mandarin at a professional level. A language with n
 
 我的中文听说读写都达到专业水平。中文不分词、没有时态，意思全靠上下文；读惯了中文，再读一份没人写文档的代码库，也就不觉得难了。而我这份工作的说明，孔子两千五百年前就写好了：
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motto-dark.svg"><img src="assets/motto-light.svg" width="100%" alt="My motto, 工欲善其事，必先利其器 (gōng yù shàn qí shì, bì xiān lì qí qì) from Confucius's Analects, writing itself in once in real stroke order: a craftsman who would do good work must first sharpen the tools. So I sharpen tools for a living: the libraries and CLIs other developers work with."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/motto-dark.svg"><img src="assets/motto-light.svg" width="100%" alt="My motto, 工欲善其事，必先利其器 (gōng yù shàn qí shì, bì xiān lì qí qì) from Confucius's Analects, writing itself in once in real stroke order: a craftsman who would do good work must first sharpen the tools. So I sharpen the tools: the libraries and CLIs other developers work with."></picture>
 
 Plus a chengyu a day, and what it means at a keyboard:
 
@@ -120,7 +120,7 @@ Open source, published to npm, with a release most weeks. The figures on these c
 <br>
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryColor": "#0d0d0d", "primaryTextColor": "#00ff00", "primaryBorderColor": "#008000", "secondaryColor": "#0d0d0d", "tertiaryColor": "#0d0d0d", "textColor": "#2e9d3e", "nodeTextColor": "#00ff00", "lineColor": "#2e9d3e", "clusterBkg": "#001a00", "clusterBorder": "#008000", "titleColor": "#00ff00", "edgeLabelBackground": "#0d0d0d"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryColor": "#03080c", "primaryTextColor": "#22d3ee", "primaryBorderColor": "#0e7490", "secondaryColor": "#03080c", "tertiaryColor": "#03080c", "textColor": "#98b2be", "nodeTextColor": "#22d3ee", "lineColor": "#0e7490", "clusterBkg": "#061018", "clusterBorder": "#0e7490", "titleColor": "#cfeaf2", "edgeLabelBackground": "#03080c"}}}%%
 flowchart TD
   cron(["00:05 UTC, and hourly 08:05–20:05 Helsinki"]) --> build
   push(["push to main"]) --> build
