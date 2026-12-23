@@ -18,73 +18,73 @@
 }
 </style>
 <g transform="translate(6 6)">
-  <rect width="840" height="298" fill="#f7fbfc"/>
-  <rect width="840" height="28" fill="#e8f3f6"/>
-  <text x="14" y="19" font-size="11.5" fill="#4b5b62" letter-spacing="1">NORTHGUILD ── MERGED TO MAIN</text>
-  <text x="826" y="19" font-size="11.5" fill="#4b5b62" text-anchor="end" letter-spacing="1">LIVE, HOURLY <tspan class="blink" fill="#0e7490">●</tspan></text>
-  <text x="22" y="54" font-size="13" fill="#4b5b62">$</text>
-  <text x="37.6" y="54" font-size="13" fill="#0e7490" textLength="265.2" lengthAdjust="spacing">git log --oneline --graph --merges</text>
-  <rect class="typing motion-only" x="37.6" y="38" width="273" height="22" fill="#f7fbfc"/>
+  <rect width="840" height="298" fill="#f6f4ef"/>
+  <rect width="840" height="28" fill="#ece8df"/>
+  <text x="14" y="19" font-size="11.5" fill="#48443c" letter-spacing="1">NORTHGUILD ── MERGED TO MAIN</text>
+  <text x="826" y="19" font-size="11.5" fill="#48443c" text-anchor="end" letter-spacing="1">LIVE, HOURLY <tspan class="blink" fill="#2a5180">●</tspan></text>
+  <text x="22" y="54" font-size="13" fill="#48443c">$</text>
+  <text x="37.6" y="54" font-size="13" fill="#2a5180" textLength="265.2" lengthAdjust="spacing">git log --oneline --graph --merges</text>
+  <rect class="typing motion-only" x="37.6" y="38" width="273" height="22" fill="#f6f4ef"/>
   <!-- After the cover, which ends its slide just where the comment starts. -->
-  <text class="comment" x="318.4" y="54" font-size="13" fill="#0891b2"># @northguild, every repo, main</text>
+  <text class="comment" x="318.4" y="54" font-size="13" fill="#8a8375"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
-    <text x="22" y="84" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#4b5b62">bd79ac8</text>
-    <text x="100" y="84" font-size="13" fill="#c2410c">(gmt)</text>
-    <text x="232.6" y="84" font-size="13" fill="#0e7490" textLength="366.6" lengthAdjust="spacingAndGlyphs">feat(core): Japanese lunisolar dates and rokuyō</text>
-    <text x="818" y="84" font-size="13" fill="#4b5b62" text-anchor="end">Dec 23</text>
+    <text x="22" y="84" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="84" font-size="13" fill="#48443c">bd79ac8</text>
+    <text x="100" y="84" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="84" font-size="13" fill="#2a5180" textLength="366.6" lengthAdjust="spacingAndGlyphs">feat(core): Japanese lunisolar dates and rokuyō</text>
+    <text x="818" y="84" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
-    <text x="22" y="105" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#4b5b62">978b60e</text>
-    <text x="100" y="105" font-size="13" fill="#c2410c">(gmt)</text>
-    <text x="232.6" y="105" font-size="13" fill="#0e7490" textLength="522.6" lengthAdjust="spacingAndGlyphs">ci: Dox browser tests in four shards, and overrides for the new de…</text>
-    <text x="818" y="105" font-size="13" fill="#4b5b62" text-anchor="end">Dec 23</text>
+    <text x="22" y="105" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="105" font-size="13" fill="#48443c">978b60e</text>
+    <text x="100" y="105" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="105" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">ci: Dox browser tests in four shards, and overrides for the new de…</text>
+    <text x="818" y="105" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
-    <text x="22" y="126" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#4b5b62">2cca202</text>
-    <text x="100" y="126" font-size="13" fill="#c2410c">(gmt)</text>
-    <text x="232.6" y="126" font-size="13" fill="#0e7490" textLength="241.8" lengthAdjust="spacingAndGlyphs">feat(core): Maya calendar dates</text>
-    <text x="818" y="126" font-size="13" fill="#4b5b62" text-anchor="end">Dec 22</text>
+    <text x="22" y="126" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="126" font-size="13" fill="#48443c">2cca202</text>
+    <text x="100" y="126" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="126" font-size="13" fill="#2a5180" textLength="241.8" lengthAdjust="spacingAndGlyphs">feat(core): Maya calendar dates</text>
+    <text x="818" y="126" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
-    <text x="22" y="147" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#4b5b62">01e6873</text>
-    <text x="100" y="147" font-size="13" fill="#c2410c">(gmt)</text>
-    <text x="232.6" y="147" font-size="13" fill="#0e7490" textLength="499.2" lengthAdjust="spacingAndGlyphs">feat(core): Burmese calendar dates and four Dox tools (CORE-122)</text>
-    <text x="818" y="147" font-size="13" fill="#4b5b62" text-anchor="end">Dec 22</text>
+    <text x="22" y="147" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="147" font-size="13" fill="#48443c">01e6873</text>
+    <text x="100" y="147" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="147" font-size="13" fill="#2a5180" textLength="499.2" lengthAdjust="spacingAndGlyphs">feat(core): Burmese calendar dates and four Dox tools (CORE-122)</text>
+    <text x="818" y="147" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
-    <text x="22" y="168" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#4b5b62">0b0a662</text>
-    <text x="100" y="168" font-size="13" fill="#c2410c">(northguild.dev)</text>
-    <text x="232.6" y="168" font-size="13" fill="#0e7490" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): sky info panel fits a laptop screen and hides what is b…</text>
-    <text x="818" y="168" font-size="13" fill="#4b5b62" text-anchor="end">Dec 22</text>
+    <text x="22" y="168" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="168" font-size="13" fill="#48443c">0b0a662</text>
+    <text x="100" y="168" font-size="13" fill="#7a5200">(northguild.dev)</text>
+    <text x="232.6" y="168" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): sky info panel fits a laptop screen and hides what is b…</text>
+    <text x="818" y="168" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
-    <text x="22" y="189" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#4b5b62">727b49e</text>
-    <text x="100" y="189" font-size="13" fill="#c2410c">(gmt)</text>
-    <text x="232.6" y="189" font-size="13" fill="#0e7490" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(dox): clear the weekly Dox gate failures in contrast and WebKit</text>
-    <text x="818" y="189" font-size="13" fill="#4b5b62" text-anchor="end">Dec 21</text>
+    <text x="22" y="189" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="189" font-size="13" fill="#48443c">727b49e</text>
+    <text x="100" y="189" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="189" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(dox): clear the weekly Dox gate failures in contrast and WebKit</text>
+    <text x="818" y="189" font-size="13" fill="#48443c" text-anchor="end">Dec 21</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
-    <text x="22" y="210" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#4b5b62">90b318c</text>
-    <text x="100" y="210" font-size="13" fill="#c2410c">(worktree)</text>
-    <text x="232.6" y="210" font-size="13" fill="#0e7490" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(ci): pass the Cloudflare secrets to the release-time docs depl…</text>
-    <text x="818" y="210" font-size="13" fill="#4b5b62" text-anchor="end">Dec 21</text>
+    <text x="22" y="210" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="210" font-size="13" fill="#48443c">90b318c</text>
+    <text x="100" y="210" font-size="13" fill="#7a5200">(worktree)</text>
+    <text x="232.6" y="210" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(ci): pass the Cloudflare secrets to the release-time docs depl…</text>
+    <text x="818" y="210" font-size="13" fill="#48443c" text-anchor="end">Dec 21</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
-    <text x="22" y="231" font-size="13" fill="#0e7490">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#4b5b62">1e93a39</text>
-    <text x="100" y="231" font-size="13" fill="#c2410c">(gmt)</text>
-    <text x="232.6" y="231" font-size="13" fill="#0e7490" textLength="335.4" lengthAdjust="spacingAndGlyphs">feat(core): Vietnamese lunar calendar dates</text>
-    <text x="818" y="231" font-size="13" fill="#4b5b62" text-anchor="end">Dec 21</text>
+    <text x="22" y="231" font-size="13" fill="#2a5180">*</text>
+    <text x="37.6" y="231" font-size="13" fill="#48443c">1e93a39</text>
+    <text x="100" y="231" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="231" font-size="13" fill="#2a5180" textLength="335.4" lengthAdjust="spacingAndGlyphs">feat(core): Vietnamese lunar calendar dates</text>
+    <text x="818" y="231" font-size="13" fill="#48443c" text-anchor="end">Dec 21</text>
   </g>
-  <g class="end"><text x="22" y="272" font-size="13" fill="#4b5b62">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#0e7490"/></g>
+  <g class="end"><text x="22" y="272" font-size="13" fill="#48443c">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#2a5180"/></g>
 </g>
-<rect x="6" y="6" width="840" height="298" fill="none" stroke="#0891b2" stroke-width="1.5"/>
-<path class="lock" d="M1.25 19.25 V1.25 H19.25 M832.75 1.25 H850.75 V19.25 M850.75 290.75 V308.75 H832.75 M19.25 308.75 H1.25 V290.75" fill="none" stroke="#0e7490" stroke-width="2.5" stroke-linecap="square"/>
+<rect x="6" y="6" width="840" height="298" fill="none" stroke="#8a8375" stroke-width="1.5"/>
+<path class="lock" d="M1.25 19.25 V1.25 H19.25 M832.75 1.25 H850.75 V19.25 M850.75 290.75 V308.75 H832.75 M19.25 308.75 H1.25 V290.75" fill="none" stroke="#2a5180" stroke-width="2.5" stroke-linecap="square"/>
 </svg>

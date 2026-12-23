@@ -16,70 +16,70 @@
 }
 </style>
 <g transform="translate(6 6)">
-  <rect width="410" height="220" fill="#03080c"/>
-  <text x="20" y="38" font-size="20" font-weight="700" fill="#22d3ee"><tspan fill="#98b2be">▸ </tspan>worktree</text>
-  <rect x="330.8" y="22" width="59.199999999999996" height="22" fill="#0c2630" stroke="#0e7490"/>
-  <text x="360.4" y="37.5" font-size="12" fill="#22d3ee" text-anchor="middle">v3.2.0</text>
-  <text x="20" y="62" font-size="12.5" fill="#98b2be">Git worktrees without the ceremony.</text>
-  <text x="20" y="79" font-size="12.5" fill="#98b2be">Hands each new worktree to a coding agent.</text>
-  <text x="20" y="112" font-size="19" font-weight="700" fill="#22d3ee">28</text>
-  <text x="20" y="130" font-size="11" fill="#98b2be">releases</text>
-  <text x="143.33333333333331" y="112" font-size="19" font-weight="700" fill="#22d3ee">10</text>
-  <text x="143.33333333333331" y="130" font-size="11" fill="#98b2be">commands</text>
-  <text x="266.66666666666663" y="112" font-size="19" font-weight="700" fill="#22d3ee">Nov 30</text>
-  <text x="266.66666666666663" y="130" font-size="11" fill="#98b2be">last release</text>
-  <line class="axis" x1="20" y1="178" x2="390" y2="178" stroke="#0e7490" stroke-width="1.5" pathLength="1"/>
-  <line x1="20.0" y1="178" x2="20.0" y2="182" stroke="#0e7490"/>
-  <text x="40.9" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Mar</text>
-  <line x1="61.7" y1="178" x2="61.7" y2="182" stroke="#0e7490"/>
-  <text x="81.9" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Apr</text>
-  <line x1="102.1" y1="178" x2="102.1" y2="182" stroke="#0e7490"/>
-  <text x="122.9" y="192" font-size="9" fill="#98b2be" text-anchor="middle">May</text>
-  <line x1="143.8" y1="178" x2="143.8" y2="182" stroke="#0e7490"/>
-  <text x="164.0" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Jun</text>
-  <line x1="184.1" y1="178" x2="184.1" y2="182" stroke="#0e7490"/>
-  <text x="205.0" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Jul</text>
-  <line x1="225.9" y1="178" x2="225.9" y2="182" stroke="#0e7490"/>
-  <text x="246.7" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Aug</text>
-  <line x1="267.6" y1="178" x2="267.6" y2="182" stroke="#0e7490"/>
-  <text x="287.7" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Sep</text>
-  <line x1="307.9" y1="178" x2="307.9" y2="182" stroke="#0e7490"/>
-  <text x="328.8" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Oct</text>
-  <line x1="349.6" y1="178" x2="349.6" y2="182" stroke="#0e7490"/>
-  <text x="369.8" y="192" font-size="9" fill="#98b2be" text-anchor="middle">Nov</text>
-  <line class="tick" x1="37.1" y1="169" x2="37.1" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.57s"/>
-  <line class="tick" x1="38.1" y1="169" x2="38.1" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.58s"/>
-  <line class="tick" x1="38.2" y1="169" x2="38.2" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.58s"/>
-  <line class="tick" x1="38.3" y1="169" x2="38.3" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.58s"/>
-  <line class="tick" x1="38.4" y1="169" x2="38.4" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.58s"/>
-  <g class="tick" style="animation-delay:0.59s"><line x1="40.8" y1="154" x2="40.8" y2="178" stroke="#22d3ee" stroke-width="2"/><text x="40.8" y="150" font-size="10" font-weight="700" fill="#f5a524" text-anchor="middle">v1</text></g>
-  <line class="tick" x1="50.5" y1="169" x2="50.5" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.63s"/>
-  <line class="tick" x1="59.7" y1="169" x2="59.7" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.67s"/>
-  <line class="tick" x1="80.0" y1="169" x2="80.0" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.76s"/>
-  <line class="tick" x1="81.2" y1="169" x2="81.2" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.76s"/>
-  <line class="tick" x1="82.7" y1="169" x2="82.7" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:0.77s"/>
-  <line class="tick" x1="259.3" y1="169" x2="259.3" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.53s"/>
-  <line class="tick" x1="260.2" y1="169" x2="260.2" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.54s"/>
-  <line class="tick" x1="260.2" y1="169" x2="260.2" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.54s"/>
-  <line class="tick" x1="275.4" y1="169" x2="275.4" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.60s"/>
-  <line class="tick" x1="278.9" y1="169" x2="278.9" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.62s"/>
-  <line class="tick" x1="279.3" y1="169" x2="279.3" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.62s"/>
-  <line class="tick" x1="281.8" y1="169" x2="281.8" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.63s"/>
-  <line class="tick" x1="282.0" y1="169" x2="282.0" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.63s"/>
-  <line class="tick" x1="283.3" y1="169" x2="283.3" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.64s"/>
-  <g class="tick" style="animation-delay:1.75s"><line x1="308.8" y1="154" x2="308.8" y2="178" stroke="#22d3ee" stroke-width="2"/><text x="308.8" y="150" font-size="10" font-weight="700" fill="#f5a524" text-anchor="middle">v2</text></g>
-  <line class="tick" x1="309.2" y1="169" x2="309.2" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.75s"/>
-  <line class="tick" x1="313.1" y1="169" x2="313.1" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.77s"/>
-  <line class="tick" x1="326.5" y1="169" x2="326.5" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:1.83s"/>
-  <g class="tick" style="animation-delay:1.96s"><line x1="358.6" y1="154" x2="358.6" y2="178" stroke="#22d3ee" stroke-width="2"/><text x="358.6" y="150" font-size="10" font-weight="700" fill="#f5a524" text-anchor="middle">v3</text></g>
-  <line class="tick" x1="380.1" y1="169" x2="380.1" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:2.06s"/>
-  <line class="tick" x1="382.7" y1="169" x2="382.7" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:2.07s"/>
-  <line class="tick" x1="389.8" y1="169" x2="389.8" y2="178" stroke="#98b2be" stroke-width="1.5" style="animation-delay:2.10s"/>
-  <circle class="pulse motion-only" cx="389.8" cy="178" r="3" fill="none" stroke="#f5a524"/>
-  <circle class="tick" cx="389.8" cy="178" r="3" fill="#f5a524" style="animation-delay:2.20s"/>
-  <text x="20" y="212" font-size="10.5" fill="#98b2be" opacity=".85">release history</text>
-  <text x="390" y="212" font-size="10.5" fill="#98b2be" opacity=".85" text-anchor="end">npx @northguild/worktree</text>
+  <rect width="410" height="220" fill="#111214"/>
+  <text x="20" y="38" font-size="20" font-weight="700" fill="#9db7d6"><tspan fill="#c2bcae">▸ </tspan>worktree</text>
+  <rect x="330.8" y="22" width="59.199999999999996" height="22" fill="#25272d" stroke="#4a4c52"/>
+  <text x="360.4" y="37.5" font-size="12" fill="#9db7d6" text-anchor="middle">v3.2.0</text>
+  <text x="20" y="62" font-size="12.5" fill="#c2bcae">Git worktrees without the ceremony.</text>
+  <text x="20" y="79" font-size="12.5" fill="#c2bcae">Hands each new worktree to a coding agent.</text>
+  <text x="20" y="112" font-size="19" font-weight="700" fill="#9db7d6">28</text>
+  <text x="20" y="130" font-size="11" fill="#c2bcae">releases</text>
+  <text x="143.33333333333331" y="112" font-size="19" font-weight="700" fill="#9db7d6">10</text>
+  <text x="143.33333333333331" y="130" font-size="11" fill="#c2bcae">commands</text>
+  <text x="266.66666666666663" y="112" font-size="19" font-weight="700" fill="#9db7d6">Nov 30</text>
+  <text x="266.66666666666663" y="130" font-size="11" fill="#c2bcae">last release</text>
+  <line class="axis" x1="20" y1="178" x2="390" y2="178" stroke="#4a4c52" stroke-width="1.5" pathLength="1"/>
+  <line x1="20.0" y1="178" x2="20.0" y2="182" stroke="#4a4c52"/>
+  <text x="40.9" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Mar</text>
+  <line x1="61.7" y1="178" x2="61.7" y2="182" stroke="#4a4c52"/>
+  <text x="81.9" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Apr</text>
+  <line x1="102.1" y1="178" x2="102.1" y2="182" stroke="#4a4c52"/>
+  <text x="122.9" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">May</text>
+  <line x1="143.8" y1="178" x2="143.8" y2="182" stroke="#4a4c52"/>
+  <text x="164.0" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Jun</text>
+  <line x1="184.1" y1="178" x2="184.1" y2="182" stroke="#4a4c52"/>
+  <text x="205.0" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Jul</text>
+  <line x1="225.9" y1="178" x2="225.9" y2="182" stroke="#4a4c52"/>
+  <text x="246.7" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Aug</text>
+  <line x1="267.6" y1="178" x2="267.6" y2="182" stroke="#4a4c52"/>
+  <text x="287.7" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Sep</text>
+  <line x1="307.9" y1="178" x2="307.9" y2="182" stroke="#4a4c52"/>
+  <text x="328.8" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Oct</text>
+  <line x1="349.6" y1="178" x2="349.6" y2="182" stroke="#4a4c52"/>
+  <text x="369.8" y="192" font-size="9" fill="#c2bcae" text-anchor="middle">Nov</text>
+  <line class="tick" x1="37.1" y1="169" x2="37.1" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.57s"/>
+  <line class="tick" x1="38.1" y1="169" x2="38.1" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.58s"/>
+  <line class="tick" x1="38.2" y1="169" x2="38.2" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.58s"/>
+  <line class="tick" x1="38.3" y1="169" x2="38.3" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.58s"/>
+  <line class="tick" x1="38.4" y1="169" x2="38.4" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.58s"/>
+  <g class="tick" style="animation-delay:0.59s"><line x1="40.8" y1="154" x2="40.8" y2="178" stroke="#9db7d6" stroke-width="2"/><text x="40.8" y="150" font-size="10" font-weight="700" fill="#e0b15c" text-anchor="middle">v1</text></g>
+  <line class="tick" x1="50.5" y1="169" x2="50.5" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.63s"/>
+  <line class="tick" x1="59.7" y1="169" x2="59.7" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.67s"/>
+  <line class="tick" x1="80.0" y1="169" x2="80.0" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.76s"/>
+  <line class="tick" x1="81.2" y1="169" x2="81.2" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.76s"/>
+  <line class="tick" x1="82.7" y1="169" x2="82.7" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:0.77s"/>
+  <line class="tick" x1="259.3" y1="169" x2="259.3" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.53s"/>
+  <line class="tick" x1="260.2" y1="169" x2="260.2" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.54s"/>
+  <line class="tick" x1="260.2" y1="169" x2="260.2" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.54s"/>
+  <line class="tick" x1="275.4" y1="169" x2="275.4" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.60s"/>
+  <line class="tick" x1="278.9" y1="169" x2="278.9" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.62s"/>
+  <line class="tick" x1="279.3" y1="169" x2="279.3" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.62s"/>
+  <line class="tick" x1="281.8" y1="169" x2="281.8" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.63s"/>
+  <line class="tick" x1="282.0" y1="169" x2="282.0" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.63s"/>
+  <line class="tick" x1="283.3" y1="169" x2="283.3" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.64s"/>
+  <g class="tick" style="animation-delay:1.75s"><line x1="308.8" y1="154" x2="308.8" y2="178" stroke="#9db7d6" stroke-width="2"/><text x="308.8" y="150" font-size="10" font-weight="700" fill="#e0b15c" text-anchor="middle">v2</text></g>
+  <line class="tick" x1="309.2" y1="169" x2="309.2" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.75s"/>
+  <line class="tick" x1="313.1" y1="169" x2="313.1" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.77s"/>
+  <line class="tick" x1="326.5" y1="169" x2="326.5" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:1.83s"/>
+  <g class="tick" style="animation-delay:1.96s"><line x1="358.6" y1="154" x2="358.6" y2="178" stroke="#9db7d6" stroke-width="2"/><text x="358.6" y="150" font-size="10" font-weight="700" fill="#e0b15c" text-anchor="middle">v3</text></g>
+  <line class="tick" x1="380.1" y1="169" x2="380.1" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:2.06s"/>
+  <line class="tick" x1="382.7" y1="169" x2="382.7" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:2.07s"/>
+  <line class="tick" x1="389.8" y1="169" x2="389.8" y2="178" stroke="#c2bcae" stroke-width="1.5" style="animation-delay:2.10s"/>
+  <circle class="pulse motion-only" cx="389.8" cy="178" r="3" fill="none" stroke="#e0b15c"/>
+  <circle class="tick" cx="389.8" cy="178" r="3" fill="#e0b15c" style="animation-delay:2.20s"/>
+  <text x="20" y="212" font-size="10.5" fill="#c2bcae" opacity=".85">release history</text>
+  <text x="390" y="212" font-size="10.5" fill="#c2bcae" opacity=".85" text-anchor="end">npx @northguild/worktree</text>
 </g>
-<rect x="6" y="6" width="410" height="220" fill="none" stroke="#0e7490" stroke-width="1.5"/>
-<path class="lock" d="M1.25 17.25 V1.25 H17.25 M404.75 1.25 H420.75 V17.25 M420.75 214.75 V230.75 H404.75 M17.25 230.75 H1.25 V214.75" fill="none" stroke="#22d3ee" stroke-width="2.5" stroke-linecap="square"/>
+<rect x="6" y="6" width="410" height="220" fill="none" stroke="#4a4c52" stroke-width="1.5"/>
+<path class="lock" d="M1.25 17.25 V1.25 H17.25 M404.75 1.25 H420.75 V17.25 M420.75 214.75 V230.75 H404.75 M17.25 230.75 H1.25 V214.75" fill="none" stroke="#9db7d6" stroke-width="2.5" stroke-linecap="square"/>
 </svg>

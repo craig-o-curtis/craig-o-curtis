@@ -11,11 +11,11 @@
 }
 </style>
 <g transform="translate(4 4)">
-  <rect width="169" height="34" fill="#f7fbfc"/>
-  <rect x="8" y="7" width="29.4" height="20" fill="#0e7490"/>
-  <text x="22.7" y="21.5" font-size="13" font-weight="700" fill="#f7fbfc" text-anchor="middle">F1</text>
-  <text x="45.4" y="21.5" font-size="13" font-weight="700" fill="#0e7490" letter-spacing="0" textLength="70.2" lengthAdjust="spacingAndGlyphs">PORTFOLIO</text>
+  <rect width="169" height="34" fill="#f6f4ef"/>
+  <rect x="8" y="7" width="29.4" height="20" fill="#2a5180"/>
+  <text x="22.7" y="21.5" font-size="13" font-weight="700" fill="#f6f4ef" text-anchor="middle">F1</text>
+  <text x="45.4" y="21.5" font-size="13" font-weight="700" fill="#2a5180" letter-spacing="0" textLength="70.2" lengthAdjust="spacingAndGlyphs">PORTFOLIO</text>
 </g>
-<rect x="4" y="4" width="169" height="34" fill="none" stroke="#0891b2" stroke-width="1"/>
-<path class="lock" d="M1 8 V1 H8 M169 1 H176 V8 M176 34 V41 H169 M8 41 H1 V34" fill="none" stroke="#0e7490" stroke-width="2" stroke-linecap="square"/>
+<rect x="4" y="4" width="169" height="34" fill="none" stroke="#8a8375" stroke-width="1"/>
+<path class="lock" d="M1 8 V1 H8 M169 1 H176 V8 M176 34 V41 H169 M8 41 H1 V34" fill="none" stroke="#2a5180" stroke-width="2" stroke-linecap="square"/>
 </svg>

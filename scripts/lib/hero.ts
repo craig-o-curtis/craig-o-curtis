@@ -1,5 +1,5 @@
 // The header: a mainframe terminal that types `npx run-cv craig` and prints the profile, the name in
-// run-cv's own logo lettering with a rolling cyan gradient, and a small "OF HOUSE" stacked in the gap
+// run-cv's own logo lettering with a rolling blue gradient, and a small "OF HOUSE" stacked in the gap
 // between first name and last. As the name lands, a few embers rise off it
 // once, as off metal on an anvil, and are gone.
 //
@@ -34,8 +34,8 @@ const NAME_TOP = 110;
 /** Blank pixel columns between first name and last, wide enough for the longest `between` line. */
 const NAME_GAP = 5;
 
-// run-cv's App.tsx rotates five stops one place every 150 ms; these are gmt's Cyan, its glow and Teal.
-const LOGO_STOPS = ["#67e8f9", "#22d3ee", "#0e7490", "#22d3ee", "#67e8f9"];
+// run-cv's App.tsx rotates five stops one place every 150 ms; these are the portfolio's blue, lit and deep.
+const LOGO_STOPS = ["#c6d6ea", "#9db7d6", "#3d5573", "#9db7d6", "#c6d6ea"];
 const LOGO_TICK = 0.15;
 // The gradient rolls a few laps as the name lands, then settles; every lap ends on the all-lit frame.
 const LOGO_LAPS = 4;

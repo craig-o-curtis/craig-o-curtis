@@ -120,7 +120,7 @@ Open source, published to npm, with a release most weeks. The figures on these c
 <br>
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryColor": "#03080c", "primaryTextColor": "#22d3ee", "primaryBorderColor": "#0e7490", "secondaryColor": "#03080c", "tertiaryColor": "#03080c", "textColor": "#98b2be", "nodeTextColor": "#22d3ee", "lineColor": "#0e7490", "clusterBkg": "#061018", "clusterBorder": "#0e7490", "titleColor": "#cfeaf2", "edgeLabelBackground": "#03080c"}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace", "primaryColor": "#111214", "primaryTextColor": "#efe9dc", "primaryBorderColor": "#7a7466", "secondaryColor": "#111214", "tertiaryColor": "#111214", "textColor": "#c2bcae", "nodeTextColor": "#efe9dc", "lineColor": "#9db7d6", "clusterBkg": "#181b22", "clusterBorder": "#7a7466", "titleColor": "#e0b15c", "edgeLabelBackground": "#111214"}}}%%
 flowchart TD
   cron(["00:05 UTC, and hourly 08:05–20:05 Helsinki"]) --> build
   push(["push to main"]) --> build

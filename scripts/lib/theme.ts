@@ -1,6 +1,6 @@
-// Palettes follow gmt's six named roles (northguild/gmt apps/dox/src/styles/gmt-tokens.css: Void, Cyan,
-// Teal, Ice, Signal), so the profile and the northguild docs sites read as one thing: a cyan HUD on the void,
-// with Signal for the accent, the forge's ember against the ice.
+// Palettes follow the portfolio panel's (HELSINKI_DARK and HELSINKI_LIGHT in portfolio.ts, after
+// craig-o-curtis.github.io), so every panel on the page reads as one thing: the portfolio's blue for the HUD,
+// its cream for the words, and its gold signal for the accent, the forge's ember.
 
 export interface Palette {
   bg: string;
@@ -13,27 +13,26 @@ export interface Palette {
 }
 
 export const DARK: Palette = {
-  bg: "#03080c",
-  bar: "#061018",
-  border: "#0e7490",
-  text: "#22d3ee",
-  dim: "#98b2be",
-  faint: "#0c2630",
-  // gmt's Signal.
-  accent: "#f5a524",
+  bg: "#111214",
+  bar: "#181b22",
+  border: "#4a4c52",
+  text: "#9db7d6",
+  dim: "#c2bcae",
+  faint: "#25272d",
+  accent: "#e0b15c",
 };
 
-// gmt's light theme, for GitHub's: deep teal on a pale ice ground, a burnt ember for the accent.
+// The portfolio panel's light palette, for GitHub's light theme: deep blue and ink on warm paper, a dark gold.
 export const LIGHT: Palette = {
-  bg: "#f7fbfc",
-  bar: "#e8f3f6",
-  border: "#0891b2",
-  // 5.1:1 on bg, 4.7:1 on bar.
-  text: "#0e7490",
-  dim: "#4b5b62",
-  faint: "#d5e9ef",
-  // 5.0:1 on bg, 4.6:1 on bar.
-  accent: "#c2410c",
+  bg: "#f6f4ef",
+  bar: "#ece8df",
+  border: "#8a8375",
+  // 7.4:1 on bg, 6.6:1 on bar.
+  text: "#2a5180",
+  dim: "#48443c",
+  faint: "#e0dcd2",
+  // 6.3:1 on bg, 5.7:1 on bar.
+  accent: "#7a5200",
 };
 
 // An SVG shown through <img> cannot load web fonts, so this is a stack of fonts the viewer already has.
