@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 88486,
-    "functions": 862,
-    "executions": 2654580,
+    "tests": 89261,
+    "functions": 867,
+    "executions": 2677830,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 28,
+    "locales": 29,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3409,
+    "total": 3412,
     "counts": [
       0,
       1,
@@ -920,7 +920,7 @@
       23,
       29,
       19,
-      2
+      5
     ],
     "levels": [
       0,
@@ -1318,6 +1318,14 @@
   "activity": [
     {
       "repo": "northguild/gmt",
+      "number": 665,
+      "sha": "0168776",
+      "title": "feat(core): Bangla calendar dates for Bangladesh",
+      "date": "2026-12-24T11:10:30Z",
+      "url": "https://github.com/northguild/gmt/pull/665"
+    },
+    {
+      "repo": "northguild/gmt",
       "number": 662,
       "sha": "b75e7bf",
       "title": "feat(core): Tibetan and Mongolian calendar dates",
@@ -1371,14 +1379,6 @@
       "title": "fix(site): sky info panel fits a laptop screen and hides what is behind it",
       "date": "2026-12-22T08:39:03Z",
       "url": "https://github.com/northguild/northguild.dev/pull/33"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 653,
-      "sha": "727b49e",
-      "title": "fix(dox): clear the weekly Dox gate failures in contrast and WebKit",
-      "date": "2026-12-21T19:37:15Z",
-      "url": "https://github.com/northguild/gmt/pull/653"
     }
   ]
 }

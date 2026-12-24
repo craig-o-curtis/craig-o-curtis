@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="310" viewBox="0 0 852 310" role="img" aria-labelledby="title">
-<title id="title">Recently merged at @northguild, newest first: gmt: feat(core): Tibetan and Mongolian calendar dates (Dec 23); gmt: feat(core): Thai, Lao and Khmer lunar calendar dates (Dec 23); gmt: feat(core): Japanese lunisolar dates and rokuyō (Dec 23); gmt: ci: Dox browser tests in four shards, and overrides for the new dependency advisories (Dec 23); gmt: feat(core): Maya calendar dates (Dec 22); gmt: feat(core): Burmese calendar dates and four Dox tools (CORE-122) (Dec 22); northguild.dev: fix(site): sky info panel fits a laptop screen and hides what is behind it (Dec 22); gmt: fix(dox): clear the weekly Dox gate failures in contrast and WebKit (Dec 21).</title>
+<title id="title">Recently merged at @northguild, newest first: gmt: feat(core): Bangla calendar dates for Bangladesh (Dec 24); gmt: feat(core): Tibetan and Mongolian calendar dates (Dec 23); gmt: feat(core): Thai, Lao and Khmer lunar calendar dates (Dec 23); gmt: feat(core): Japanese lunisolar dates and rokuyō (Dec 23); gmt: ci: Dox browser tests in four shards, and overrides for the new dependency advisories (Dec 23); gmt: feat(core): Maya calendar dates (Dec 22); gmt: feat(core): Burmese calendar dates and four Dox tools (CORE-122) (Dec 22); northguild.dev: fix(site): sky info panel fits a laptop screen and hides what is behind it (Dec 22).</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -29,59 +29,59 @@
   <text class="comment" x="318.4" y="54" font-size="13" fill="#8a8375"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
     <text x="22" y="84" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#48443c">b75e7bf</text>
+    <text x="37.6" y="84" font-size="13" fill="#48443c">0168776</text>
     <text x="100" y="84" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="84" font-size="13" fill="#2a5180" textLength="374.4" lengthAdjust="spacingAndGlyphs">feat(core): Tibetan and Mongolian calendar dates</text>
-    <text x="818" y="84" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
+    <text x="232.6" y="84" font-size="13" fill="#2a5180" textLength="374.4" lengthAdjust="spacingAndGlyphs">feat(core): Bangla calendar dates for Bangladesh</text>
+    <text x="818" y="84" font-size="13" fill="#48443c" text-anchor="end">Dec 24</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
     <text x="22" y="105" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#48443c">7ffab32</text>
+    <text x="37.6" y="105" font-size="13" fill="#48443c">b75e7bf</text>
     <text x="100" y="105" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="105" font-size="13" fill="#2a5180" textLength="405.6" lengthAdjust="spacingAndGlyphs">feat(core): Thai, Lao and Khmer lunar calendar dates</text>
+    <text x="232.6" y="105" font-size="13" fill="#2a5180" textLength="374.4" lengthAdjust="spacingAndGlyphs">feat(core): Tibetan and Mongolian calendar dates</text>
     <text x="818" y="105" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
     <text x="22" y="126" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#48443c">bd79ac8</text>
+    <text x="37.6" y="126" font-size="13" fill="#48443c">7ffab32</text>
     <text x="100" y="126" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="126" font-size="13" fill="#2a5180" textLength="366.6" lengthAdjust="spacingAndGlyphs">feat(core): Japanese lunisolar dates and rokuyō</text>
+    <text x="232.6" y="126" font-size="13" fill="#2a5180" textLength="405.6" lengthAdjust="spacingAndGlyphs">feat(core): Thai, Lao and Khmer lunar calendar dates</text>
     <text x="818" y="126" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
     <text x="22" y="147" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#48443c">978b60e</text>
+    <text x="37.6" y="147" font-size="13" fill="#48443c">bd79ac8</text>
     <text x="100" y="147" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="147" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">ci: Dox browser tests in four shards, and overrides for the new de…</text>
+    <text x="232.6" y="147" font-size="13" fill="#2a5180" textLength="366.6" lengthAdjust="spacingAndGlyphs">feat(core): Japanese lunisolar dates and rokuyō</text>
     <text x="818" y="147" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
     <text x="22" y="168" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#48443c">2cca202</text>
+    <text x="37.6" y="168" font-size="13" fill="#48443c">978b60e</text>
     <text x="100" y="168" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="168" font-size="13" fill="#2a5180" textLength="241.8" lengthAdjust="spacingAndGlyphs">feat(core): Maya calendar dates</text>
-    <text x="818" y="168" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
+    <text x="232.6" y="168" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">ci: Dox browser tests in four shards, and overrides for the new de…</text>
+    <text x="818" y="168" font-size="13" fill="#48443c" text-anchor="end">Dec 23</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
     <text x="22" y="189" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#48443c">01e6873</text>
+    <text x="37.6" y="189" font-size="13" fill="#48443c">2cca202</text>
     <text x="100" y="189" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="189" font-size="13" fill="#2a5180" textLength="499.2" lengthAdjust="spacingAndGlyphs">feat(core): Burmese calendar dates and four Dox tools (CORE-122)</text>
+    <text x="232.6" y="189" font-size="13" fill="#2a5180" textLength="241.8" lengthAdjust="spacingAndGlyphs">feat(core): Maya calendar dates</text>
     <text x="818" y="189" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
     <text x="22" y="210" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#48443c">0b0a662</text>
-    <text x="100" y="210" font-size="13" fill="#7a5200">(northguild.dev)</text>
-    <text x="232.6" y="210" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): sky info panel fits a laptop screen and hides what is b…</text>
+    <text x="37.6" y="210" font-size="13" fill="#48443c">01e6873</text>
+    <text x="100" y="210" font-size="13" fill="#7a5200">(gmt)</text>
+    <text x="232.6" y="210" font-size="13" fill="#2a5180" textLength="499.2" lengthAdjust="spacingAndGlyphs">feat(core): Burmese calendar dates and four Dox tools (CORE-122)</text>
     <text x="818" y="210" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
     <text x="22" y="231" font-size="13" fill="#2a5180">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#48443c">727b49e</text>
-    <text x="100" y="231" font-size="13" fill="#7a5200">(gmt)</text>
-    <text x="232.6" y="231" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(dox): clear the weekly Dox gate failures in contrast and WebKit</text>
-    <text x="818" y="231" font-size="13" fill="#48443c" text-anchor="end">Dec 21</text>
+    <text x="37.6" y="231" font-size="13" fill="#48443c">0b0a662</text>
+    <text x="100" y="231" font-size="13" fill="#7a5200">(northguild.dev)</text>
+    <text x="232.6" y="231" font-size="13" fill="#2a5180" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): sky info panel fits a laptop screen and hides what is b…</text>
+    <text x="818" y="231" font-size="13" fill="#48443c" text-anchor="end">Dec 22</text>
   </g>
   <g class="end"><text x="22" y="272" font-size="13" fill="#48443c">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#2a5180"/></g>
 </g>
