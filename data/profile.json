@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 87615,
-    "functions": 852,
-    "executions": 2628450,
+    "tests": 88486,
+    "functions": 862,
+    "executions": 2654580,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 27,
+    "locales": 28,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3405,
+    "total": 3409,
     "counts": [
       0,
       1,
@@ -919,7 +919,8 @@
       5,
       23,
       29,
-      17
+      19,
+      2
     ],
     "levels": [
       0,
@@ -1289,6 +1290,7 @@
       1,
       1,
       2,
+      1,
       1
     ]
   },
@@ -1300,7 +1302,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31911
+      "stars": 31914
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1314,6 +1316,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 662,
+      "sha": "b75e7bf",
+      "title": "feat(core): Tibetan and Mongolian calendar dates",
+      "date": "2026-12-23T23:37:29Z",
+      "url": "https://github.com/northguild/gmt/pull/662"
+    },
     {
       "repo": "northguild/gmt",
       "number": 663,
@@ -1369,14 +1379,6 @@
       "title": "fix(dox): clear the weekly Dox gate failures in contrast and WebKit",
       "date": "2026-12-21T19:37:15Z",
       "url": "https://github.com/northguild/gmt/pull/653"
-    },
-    {
-      "repo": "northguild/worktree",
-      "number": 397,
-      "sha": "90b318c",
-      "title": "fix(ci): pass the Cloudflare secrets to the release-time docs deploy",
-      "date": "2026-12-21T18:01:42Z",
-      "url": "https://github.com/northguild/worktree/pull/397"
     }
   ]
 }
