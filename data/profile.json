@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 89261,
-    "functions": 867,
-    "executions": 2677830,
+    "tests": 90759,
+    "functions": 872,
+    "executions": 2722770,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 29,
+    "locales": 31,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3414,
+    "total": 3417,
     "counts": [
       0,
       1,
@@ -921,7 +921,7 @@
       29,
       19,
       6,
-      1
+      4
     ],
     "levels": [
       0,
@@ -1304,7 +1304,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31922
+      "stars": 31927
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1318,6 +1318,22 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 666,
+      "sha": "197a84e",
+      "title": "feat(core): Islamic dates by crescent visibility",
+      "date": "2026-12-25T19:06:10Z",
+      "url": "https://github.com/northguild/gmt/pull/666"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 668,
+      "sha": "4aa11bd",
+      "title": "fix(plain): pattern parsers read decomposed text, locale casing and month names beside a year",
+      "date": "2026-12-25T18:31:53Z",
+      "url": "https://github.com/northguild/gmt/pull/668"
+    },
     {
       "repo": "northguild/gmt",
       "number": 665,
@@ -1365,22 +1381,6 @@
       "title": "feat(core): Maya calendar dates",
       "date": "2026-12-22T20:04:26Z",
       "url": "https://github.com/northguild/gmt/pull/658"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 659,
-      "sha": "01e6873",
-      "title": "feat(core): Burmese calendar dates and four Dox tools (CORE-122)",
-      "date": "2026-12-22T15:13:36Z",
-      "url": "https://github.com/northguild/gmt/pull/659"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 33,
-      "sha": "0b0a662",
-      "title": "fix(site): sky info panel fits a laptop screen and hides what is behind it",
-      "date": "2026-12-22T08:39:03Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/33"
     }
   ]
 }
