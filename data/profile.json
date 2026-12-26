@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 90759,
-    "functions": 872,
-    "executions": 2722770,
+    "tests": 92622,
+    "functions": 892,
+    "executions": 2778660,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 31,
+    "locales": 33,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-21",
-    "total": 3417,
+    "total": 3423,
     "counts": [
       0,
       1,
@@ -922,7 +922,7 @@
       19,
       6,
       4,
-      0
+      6
     ],
     "levels": [
       0,
@@ -1295,7 +1295,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1306,7 +1306,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 31932
+      "stars": 31967
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1320,6 +1320,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 669,
+      "sha": "97cb926",
+      "title": "feat(core): Hindu and Nepali calendar dates",
+      "date": "2026-12-26T11:01:03Z",
+      "url": "https://github.com/northguild/gmt/pull/669"
+    },
     {
       "repo": "northguild/gmt",
       "number": 666,
@@ -1375,14 +1383,6 @@
       "title": "ci: Dox browser tests in four shards, and overrides for the new dependency advisories",
       "date": "2026-12-23T06:06:38Z",
       "url": "https://github.com/northguild/gmt/pull/660"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 658,
-      "sha": "2cca202",
-      "title": "feat(core): Maya calendar dates",
-      "date": "2026-12-22T20:04:26Z",
-      "url": "https://github.com/northguild/gmt/pull/658"
     }
   ]
 }
