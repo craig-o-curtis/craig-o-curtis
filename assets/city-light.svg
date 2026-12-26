@@ -80,7 +80,7 @@
 <g clip-path="url(#screen)">
   <rect width="840" height="330" fill="#f6f4ef"/>
   <text x="20" y="36" font-size="18" font-weight="700" fill="#2a5180"><tspan fill="#48443c">▸ </tspan>contributions</text>
-  <text x="820" y="36" font-size="11" fill="#48443c" text-anchor="end">Dec 21 2025 – Dec 25 2026</text>
+  <text x="820" y="36" font-size="11" fill="#48443c" text-anchor="end">Dec 21 2025 – Dec 26 2026</text>
   <g clip-path="url(#behind)"><g class="sun"><path d="M13 0L17 0M9.2 9.2L12 12M0 13L0 17M-9.2 9.2L-12 12M-13 0L-17 0M-9.2 -9.2L-12 -12M0 -13L0 -17M9.2 -9.2L12 -12" stroke="#8a8375" stroke-width="1.2" stroke-linecap="round" opacity=".7"/><circle r="10" fill="#e6d7b4" stroke="#8a8375" stroke-width=".8"/></g></g>
   
   <g clip-path="url(#behind)"><g transform="translate(20 246) scale(1.0000 1.1500)">
