@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 94196,
+    "tests": 94225,
     "functions": 905,
-    "executions": 2825880,
+    "executions": 2826750,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3434,
+    "total": 3435,
     "counts": [
       0,
       2,
@@ -916,7 +916,7 @@
       6,
       4,
       14,
-      3
+      4
     ],
     "levels": [
       0,
@@ -1310,6 +1310,14 @@
   "activity": [
     {
       "repo": "northguild/gmt",
+      "number": 679,
+      "sha": "673add1",
+      "title": "perf(core): stop clock-change searches at the end of the span asked",
+      "date": "2026-12-27T18:06:37Z",
+      "url": "https://github.com/northguild/gmt/pull/679"
+    },
+    {
+      "repo": "northguild/gmt",
       "number": 677,
       "sha": "796231e",
       "title": "feat(core): Balinese Pawukon cycle dates",
@@ -1363,14 +1371,6 @@
       "title": "feat(core): Bangla calendar dates for Bangladesh",
       "date": "2026-12-24T11:10:30Z",
       "url": "https://github.com/northguild/gmt/pull/665"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 662,
-      "sha": "b75e7bf",
-      "title": "feat(core): Tibetan and Mongolian calendar dates",
-      "date": "2026-12-23T23:37:29Z",
-      "url": "https://github.com/northguild/gmt/pull/662"
     }
   ]
 }
