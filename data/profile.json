@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 94225,
-    "functions": 905,
-    "executions": 2826750,
+    "tests": 95022,
+    "functions": 913,
+    "executions": 2850660,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 35,
+    "locales": 36,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3435,
+    "total": 3434,
     "counts": [
       0,
       2,
@@ -916,7 +916,8 @@
       6,
       4,
       14,
-      4
+      4,
+      1
     ],
     "levels": [
       0,
@@ -1283,6 +1284,7 @@
       1,
       1,
       1,
+      1,
       1
     ]
   },
@@ -1294,7 +1296,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32022
+      "stars": 32029
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1308,6 +1310,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 678,
+      "sha": "2f59538",
+      "title": "feat(core): Javanese calendar dates",
+      "date": "2026-12-28T05:58:39Z",
+      "url": "https://github.com/northguild/gmt/pull/678"
+    },
     {
       "repo": "northguild/gmt",
       "number": 679,
@@ -1363,14 +1373,6 @@
       "title": "fix(plain): pattern parsers read decomposed text, locale casing and month names beside a year",
       "date": "2026-12-25T18:31:53Z",
       "url": "https://github.com/northguild/gmt/pull/668"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 665,
-      "sha": "0168776",
-      "title": "feat(core): Bangla calendar dates for Bangladesh",
-      "date": "2026-12-24T11:10:30Z",
-      "url": "https://github.com/northguild/gmt/pull/665"
     }
   ]
 }
