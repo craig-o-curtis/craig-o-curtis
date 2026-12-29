@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3439,
+    "total": 3446,
     "counts": [
       0,
       2,
@@ -917,7 +917,8 @@
       4,
       14,
       4,
-      6
+      12,
+      1
     ],
     "levels": [
       0,
@@ -1285,6 +1286,7 @@
       1,
       1,
       1,
+      1,
       1
     ]
   },
@@ -1296,7 +1298,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32037
+      "stars": 32041
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1310,6 +1312,30 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 684,
+      "sha": "f3c7279",
+      "title": "feat(dox): About page and header heart (DOX-G25, #682)",
+      "date": "2026-12-28T23:35:04Z",
+      "url": "https://github.com/northguild/gmt/pull/684"
+    },
+    {
+      "repo": "northguild/northguild.dev",
+      "number": 37,
+      "sha": "9249d0a",
+      "title": "fix(site): rename the About page sponsor classes so ad blockers show them",
+      "date": "2026-12-28T19:23:22Z",
+      "url": "https://github.com/northguild/northguild.dev/pull/37"
+    },
+    {
+      "repo": "northguild/northguild.dev",
+      "number": 35,
+      "sha": "897911e",
+      "title": "feat(site): About page with owners, sponsor, ways to help and projects",
+      "date": "2026-12-28T18:10:19Z",
+      "url": "https://github.com/northguild/northguild.dev/pull/35"
+    },
     {
       "repo": "northguild/gmt",
       "number": 678,
@@ -1349,30 +1375,6 @@
       "title": "feat(core): Zoroastrian calendar dates",
       "date": "2026-12-26T18:29:16Z",
       "url": "https://github.com/northguild/gmt/pull/675"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 669,
-      "sha": "97cb926",
-      "title": "feat(core): Hindu and Nepali calendar dates",
-      "date": "2026-12-26T11:01:03Z",
-      "url": "https://github.com/northguild/gmt/pull/669"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 666,
-      "sha": "197a84e",
-      "title": "feat(core): Islamic dates by crescent visibility",
-      "date": "2026-12-25T19:06:10Z",
-      "url": "https://github.com/northguild/gmt/pull/666"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 668,
-      "sha": "4aa11bd",
-      "title": "fix(plain): pattern parsers read decomposed text, locale casing and month names beside a year",
-      "date": "2026-12-25T18:31:53Z",
-      "url": "https://github.com/northguild/gmt/pull/668"
     }
   ]
 }
