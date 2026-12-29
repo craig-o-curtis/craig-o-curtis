@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3453,
+    "total": 3454,
     "counts": [
       0,
       2,
@@ -918,7 +918,7 @@
       14,
       4,
       12,
-      8
+      9
     ],
     "levels": [
       0,
@@ -1298,7 +1298,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32047
+      "stars": 32049
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1312,6 +1312,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 686,
+      "sha": "fa5e6e8",
+      "title": "fix(dox): thin vertical scrollbars in GMT's cyan (DOX-G26, #685)",
+      "date": "2026-12-29T15:04:09Z",
+      "url": "https://github.com/northguild/gmt/pull/686"
+    },
     {
       "repo": "northguild/northguild.dev",
       "number": 38,
@@ -1367,14 +1375,6 @@
       "title": "feat(core): Javanese calendar dates",
       "date": "2026-12-28T05:58:39Z",
       "url": "https://github.com/northguild/gmt/pull/678"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 679,
-      "sha": "673add1",
-      "title": "perf(core): stop clock-change searches at the end of the span asked",
-      "date": "2026-12-27T18:06:37Z",
-      "url": "https://github.com/northguild/gmt/pull/679"
     }
   ]
 }
