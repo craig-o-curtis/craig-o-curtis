@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3447,
+    "total": 3453,
     "counts": [
       0,
       2,
@@ -918,7 +918,7 @@
       14,
       4,
       12,
-      2
+      8
     ],
     "levels": [
       0,
@@ -1298,7 +1298,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32044
+      "stars": 32047
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1312,6 +1312,30 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/northguild.dev",
+      "number": 38,
+      "sha": "8dad9c3",
+      "title": "fix(site): thin scrollbar, so the room kept for it is narrow",
+      "date": "2026-12-29T12:25:08Z",
+      "url": "https://github.com/northguild/northguild.dev/pull/38"
+    },
+    {
+      "repo": "northguild/worktree",
+      "number": 400,
+      "sha": "6bb3e2b",
+      "title": "fix(docs): keep the scrollbar's room on every page",
+      "date": "2026-12-29T12:19:16Z",
+      "url": "https://github.com/northguild/worktree/pull/400"
+    },
+    {
+      "repo": "northguild/worktree",
+      "number": 399,
+      "sha": "21d3e27",
+      "title": "feat(docs): About page, and the header heart points at it",
+      "date": "2026-12-29T11:14:34Z",
+      "url": "https://github.com/northguild/worktree/pull/399"
+    },
     {
       "repo": "northguild/gmt",
       "number": 684,
@@ -1351,30 +1375,6 @@
       "title": "perf(core): stop clock-change searches at the end of the span asked",
       "date": "2026-12-27T18:06:37Z",
       "url": "https://github.com/northguild/gmt/pull/679"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 677,
-      "sha": "796231e",
-      "title": "feat(core): Balinese Pawukon cycle dates",
-      "date": "2026-12-27T06:37:37Z",
-      "url": "https://github.com/northguild/gmt/pull/677"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 676,
-      "sha": "36008cf",
-      "title": "feat(core): Nanakshahi calendar dates",
-      "date": "2026-12-26T19:14:20Z",
-      "url": "https://github.com/northguild/gmt/pull/676"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 675,
-      "sha": "b215cff",
-      "title": "feat(core): Zoroastrian calendar dates",
-      "date": "2026-12-26T18:29:16Z",
-      "url": "https://github.com/northguild/gmt/pull/675"
     }
   ]
 }
