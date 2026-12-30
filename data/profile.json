@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 95022,
+    "tests": 96540,
     "functions": 913,
-    "executions": 2850660,
+    "executions": 2896200,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -30,7 +30,7 @@
       "24",
       "26"
     ],
-    "locales": 36,
+    "locales": 37,
     "namespaces": 22
   },
   "worktree": {
@@ -550,7 +550,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3454,
+    "total": 3461,
     "counts": [
       0,
       2,
@@ -919,7 +919,7 @@
       4,
       12,
       9,
-      0
+      7
     ],
     "levels": [
       0,
@@ -1289,7 +1289,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1300,7 +1300,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32063
+      "stars": 32066
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1314,6 +1314,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 681,
+      "sha": "6c78e0c",
+      "title": "feat(core)!: calendar audit before 1.27.0",
+      "date": "2026-12-30T16:43:58Z",
+      "url": "https://github.com/northguild/gmt/pull/681"
+    },
     {
       "repo": "northguild/gmt",
       "number": 686,
@@ -1369,14 +1377,6 @@
       "title": "feat(site): About page with owners, sponsor, ways to help and projects",
       "date": "2026-12-28T18:10:19Z",
       "url": "https://github.com/northguild/northguild.dev/pull/35"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 678,
-      "sha": "2f59538",
-      "title": "feat(core): Javanese calendar dates",
-      "date": "2026-12-28T05:58:39Z",
-      "url": "https://github.com/northguild/gmt/pull/678"
     }
   ]
 }
