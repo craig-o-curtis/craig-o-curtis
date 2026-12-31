@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 96543,
+    "tests": 96562,
     "functions": 913,
-    "executions": 2896290,
+    "executions": 2896860,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -556,7 +556,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3470,
+    "total": 3471,
     "counts": [
       0,
       2,
@@ -926,7 +926,7 @@
       12,
       9,
       8,
-      8
+      9
     ],
     "levels": [
       0,
@@ -1324,6 +1324,14 @@
   "activity": [
     {
       "repo": "northguild/gmt",
+      "number": 695,
+      "sha": "cdd8d04",
+      "title": "ci(canary): test on the newest Node and on Bun every week, and publish Bun and Deno facts",
+      "date": "2026-12-31T15:47:45Z",
+      "url": "https://github.com/northguild/gmt/pull/695"
+    },
+    {
+      "repo": "northguild/gmt",
       "number": 689,
       "sha": "9e239d1",
       "title": "docs(domination): add the MISP time story",
@@ -1377,14 +1385,6 @@
       "title": "fix(site): thin scrollbar, so the room kept for it is narrow",
       "date": "2026-12-29T12:25:08Z",
       "url": "https://github.com/northguild/northguild.dev/pull/38"
-    },
-    {
-      "repo": "northguild/worktree",
-      "number": 400,
-      "sha": "6bb3e2b",
-      "title": "fix(docs): keep the scrollbar's room on every page",
-      "date": "2026-12-29T12:19:16Z",
-      "url": "https://github.com/northguild/worktree/pull/400"
     }
   ]
 }
