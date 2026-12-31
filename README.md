@@ -105,8 +105,8 @@ Open source, published to npm, with a release most weeks. The figures on these c
 <!-- releases:start -->
 | Project | Latest release | Date | Releases, last 90 days |
 | --- | --- | --- | ---: |
-| [gmt](https://github.com/northguild/gmt) | [`@northguild/gmt@1.26.0`](https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.26.0) | 2026-12-12 | 10 |
-| [worktree](https://github.com/northguild/worktree) | [`v3.2.0`](https://github.com/northguild/worktree/releases/tag/v3.2.0) | 2026-11-30 | 7 |
+| [gmt](https://github.com/northguild/gmt) | [`@northguild/gmt@1.27.0`](https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.27.0) | 2026-12-30 | 11 |
+| [worktree](https://github.com/northguild/worktree) | [`v3.2.0`](https://github.com/northguild/worktree/releases/tag/v3.2.0) | 2026-11-30 | 6 |
 <!-- releases:end -->
 
 <a href="https://craig-o-curtis.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" width="100%" alt="There's more at craig-o-curtis.github.io: my portfolio, an interactive dashboard of my work, stack, open source and agent workflows, over Helsinki's skyline from the harbour. Its field guide asks 12 questions, and each right answer unlocks a skin, a scene or a synth track. Still locked: Mainframe, Retro 82, Solid, Rain and NorthGuild."></picture></a>

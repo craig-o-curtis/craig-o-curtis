@@ -5,8 +5,8 @@
       "lastRelease": "2026-11-30T20:49:55Z"
     },
     "@northguild/gmt": {
-      "version": "1.26.0",
-      "lastRelease": "2026-12-12T18:36:44Z"
+      "version": "1.27.0",
+      "lastRelease": "2026-12-30T21:46:05Z"
     }
   },
   "gmt": {
@@ -37,6 +37,12 @@
     "commands": 10
   },
   "releases": [
+    {
+      "repo": "northguild/gmt",
+      "name": "@northguild/gmt@1.27.0",
+      "url": "https://github.com/northguild/gmt/releases/tag/%40northguild/gmt%401.27.0",
+      "date": "2026-12-30T21:46:05Z"
+    },
     {
       "repo": "northguild/gmt",
       "name": "@northguild/gmt@1.26.0",
@@ -550,7 +556,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3461,
+    "total": 3463,
     "counts": [
       0,
       2,
@@ -919,7 +925,8 @@
       4,
       12,
       9,
-      7
+      9,
+      0
     ],
     "levels": [
       0,
@@ -1289,7 +1296,8 @@
       1,
       1,
       1,
-      1
+      1,
+      0
     ]
   },
   "submissions": [
@@ -1300,7 +1308,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32066
+      "stars": 32069
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1314,6 +1322,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 691,
+      "sha": "781589c",
+      "title": "release: v1.27.0",
+      "date": "2026-12-30T21:42:11Z",
+      "url": "https://github.com/northguild/gmt/pull/691"
+    },
     {
       "repo": "northguild/gmt",
       "number": 681,
@@ -1369,14 +1385,6 @@
       "title": "fix(site): rename the About page sponsor classes so ad blockers show them",
       "date": "2026-12-28T19:23:22Z",
       "url": "https://github.com/northguild/northguild.dev/pull/37"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 35,
-      "sha": "897911e",
-      "title": "feat(site): About page with owners, sponsor, ways to help and projects",
-      "date": "2026-12-28T18:10:19Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/35"
     }
   ]
 }
