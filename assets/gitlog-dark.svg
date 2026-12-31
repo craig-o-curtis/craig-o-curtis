@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="852" height="310" viewBox="0 0 852 310" role="img" aria-labelledby="title">
-<title id="title">Recently merged at @northguild, newest first: gmt: release: v1.27.0 (Dec 30); gmt: feat(core)!: calendar audit before 1.27.0 (Dec 30); gmt: fix(dox): thin vertical scrollbars in GMT's cyan (DOX-G26, #685) (Dec 29); northguild.dev: fix(site): thin scrollbar, so the room kept for it is narrow (Dec 29); worktree: fix(docs): keep the scrollbar's room on every page (Dec 29); worktree: feat(docs): About page, and the header heart points at it (Dec 29); gmt: feat(dox): About page and header heart (DOX-G25, #682) (Dec 28); northguild.dev: fix(site): rename the About page sponsor classes so ad blockers show them (Dec 28).</title>
+<title id="title">Recently merged at @northguild, newest first: gmt: docs(domination): add the MISP time story (Dec 31); gmt: fix(dox): row names and source links pass the axe gate (Dec 31); gmt: docs(timescale): say that bracketed zones are refused (Dec 31); gmt: release: v1.27.0 (Dec 30); gmt: feat(core)!: calendar audit before 1.27.0 (Dec 30); gmt: fix(dox): thin vertical scrollbars in GMT's cyan (DOX-G26, #685) (Dec 29); northguild.dev: fix(site): thin scrollbar, so the room kept for it is narrow (Dec 29); worktree: fix(docs): keep the scrollbar's room on every page (Dec 29).</title>
 <style>
   text { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace; white-space: pre; }
   @keyframes appear { from { opacity: 0; } }
@@ -29,59 +29,59 @@
   <text class="comment" x="318.4" y="54" font-size="13" fill="#4a4c52"># @northguild, every repo, main</text>
   <g class="ln" style="animation-delay:2.28s">
     <text x="22" y="84" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="84" font-size="13" fill="#c2bcae">781589c</text>
+    <text x="37.6" y="84" font-size="13" fill="#c2bcae">9e239d1</text>
     <text x="100" y="84" font-size="13" fill="#e0b15c">(gmt)</text>
-    <text x="232.6" y="84" font-size="13" fill="#9db7d6" textLength="124.8" lengthAdjust="spacingAndGlyphs">release: v1.27.0</text>
-    <text x="818" y="84" font-size="13" fill="#c2bcae" text-anchor="end">Dec 30</text>
+    <text x="232.6" y="84" font-size="13" fill="#9db7d6" textLength="319.8" lengthAdjust="spacingAndGlyphs">docs(domination): add the MISP time story</text>
+    <text x="818" y="84" font-size="13" fill="#c2bcae" text-anchor="end">Dec 31</text>
   </g>
   <g class="ln" style="animation-delay:2.46s">
     <text x="22" y="105" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="105" font-size="13" fill="#c2bcae">6c78e0c</text>
+    <text x="37.6" y="105" font-size="13" fill="#c2bcae">ff77713</text>
     <text x="100" y="105" font-size="13" fill="#e0b15c">(gmt)</text>
-    <text x="232.6" y="105" font-size="13" fill="#9db7d6" textLength="319.8" lengthAdjust="spacingAndGlyphs">feat(core)!: calendar audit before 1.27.0</text>
-    <text x="818" y="105" font-size="13" fill="#c2bcae" text-anchor="end">Dec 30</text>
+    <text x="232.6" y="105" font-size="13" fill="#9db7d6" textLength="421.2" lengthAdjust="spacingAndGlyphs">fix(dox): row names and source links pass the axe gate</text>
+    <text x="818" y="105" font-size="13" fill="#c2bcae" text-anchor="end">Dec 31</text>
   </g>
   <g class="ln" style="animation-delay:2.64s">
     <text x="22" y="126" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="126" font-size="13" fill="#c2bcae">fa5e6e8</text>
+    <text x="37.6" y="126" font-size="13" fill="#c2bcae">acc6802</text>
     <text x="100" y="126" font-size="13" fill="#e0b15c">(gmt)</text>
-    <text x="232.6" y="126" font-size="13" fill="#9db7d6" textLength="499.2" lengthAdjust="spacingAndGlyphs">fix(dox): thin vertical scrollbars in GMT's cyan (DOX-G26, #685)</text>
-    <text x="818" y="126" font-size="13" fill="#c2bcae" text-anchor="end">Dec 29</text>
+    <text x="232.6" y="126" font-size="13" fill="#9db7d6" textLength="413.4" lengthAdjust="spacingAndGlyphs">docs(timescale): say that bracketed zones are refused</text>
+    <text x="818" y="126" font-size="13" fill="#c2bcae" text-anchor="end">Dec 31</text>
   </g>
   <g class="ln" style="animation-delay:2.82s">
     <text x="22" y="147" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="147" font-size="13" fill="#c2bcae">8dad9c3</text>
-    <text x="100" y="147" font-size="13" fill="#e0b15c">(northguild.dev)</text>
-    <text x="232.6" y="147" font-size="13" fill="#9db7d6" textLength="468" lengthAdjust="spacingAndGlyphs">fix(site): thin scrollbar, so the room kept for it is narrow</text>
-    <text x="818" y="147" font-size="13" fill="#c2bcae" text-anchor="end">Dec 29</text>
+    <text x="37.6" y="147" font-size="13" fill="#c2bcae">781589c</text>
+    <text x="100" y="147" font-size="13" fill="#e0b15c">(gmt)</text>
+    <text x="232.6" y="147" font-size="13" fill="#9db7d6" textLength="124.8" lengthAdjust="spacingAndGlyphs">release: v1.27.0</text>
+    <text x="818" y="147" font-size="13" fill="#c2bcae" text-anchor="end">Dec 30</text>
   </g>
   <g class="ln" style="animation-delay:3.00s">
     <text x="22" y="168" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="168" font-size="13" fill="#c2bcae">6bb3e2b</text>
-    <text x="100" y="168" font-size="13" fill="#e0b15c">(worktree)</text>
-    <text x="232.6" y="168" font-size="13" fill="#9db7d6" textLength="390" lengthAdjust="spacingAndGlyphs">fix(docs): keep the scrollbar's room on every page</text>
-    <text x="818" y="168" font-size="13" fill="#c2bcae" text-anchor="end">Dec 29</text>
+    <text x="37.6" y="168" font-size="13" fill="#c2bcae">6c78e0c</text>
+    <text x="100" y="168" font-size="13" fill="#e0b15c">(gmt)</text>
+    <text x="232.6" y="168" font-size="13" fill="#9db7d6" textLength="319.8" lengthAdjust="spacingAndGlyphs">feat(core)!: calendar audit before 1.27.0</text>
+    <text x="818" y="168" font-size="13" fill="#c2bcae" text-anchor="end">Dec 30</text>
   </g>
   <g class="ln" style="animation-delay:3.18s">
     <text x="22" y="189" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="189" font-size="13" fill="#c2bcae">21d3e27</text>
-    <text x="100" y="189" font-size="13" fill="#e0b15c">(worktree)</text>
-    <text x="232.6" y="189" font-size="13" fill="#9db7d6" textLength="444.6" lengthAdjust="spacingAndGlyphs">feat(docs): About page, and the header heart points at it</text>
+    <text x="37.6" y="189" font-size="13" fill="#c2bcae">fa5e6e8</text>
+    <text x="100" y="189" font-size="13" fill="#e0b15c">(gmt)</text>
+    <text x="232.6" y="189" font-size="13" fill="#9db7d6" textLength="499.2" lengthAdjust="spacingAndGlyphs">fix(dox): thin vertical scrollbars in GMT's cyan (DOX-G26, #685)</text>
     <text x="818" y="189" font-size="13" fill="#c2bcae" text-anchor="end">Dec 29</text>
   </g>
   <g class="ln" style="animation-delay:3.36s">
     <text x="22" y="210" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="210" font-size="13" fill="#c2bcae">f3c7279</text>
-    <text x="100" y="210" font-size="13" fill="#e0b15c">(gmt)</text>
-    <text x="232.6" y="210" font-size="13" fill="#9db7d6" textLength="421.2" lengthAdjust="spacingAndGlyphs">feat(dox): About page and header heart (DOX-G25, #682)</text>
-    <text x="818" y="210" font-size="13" fill="#c2bcae" text-anchor="end">Dec 28</text>
+    <text x="37.6" y="210" font-size="13" fill="#c2bcae">8dad9c3</text>
+    <text x="100" y="210" font-size="13" fill="#e0b15c">(northguild.dev)</text>
+    <text x="232.6" y="210" font-size="13" fill="#9db7d6" textLength="468" lengthAdjust="spacingAndGlyphs">fix(site): thin scrollbar, so the room kept for it is narrow</text>
+    <text x="818" y="210" font-size="13" fill="#c2bcae" text-anchor="end">Dec 29</text>
   </g>
   <g class="ln" style="animation-delay:3.54s">
     <text x="22" y="231" font-size="13" fill="#9db7d6">*</text>
-    <text x="37.6" y="231" font-size="13" fill="#c2bcae">9249d0a</text>
-    <text x="100" y="231" font-size="13" fill="#e0b15c">(northguild.dev)</text>
-    <text x="232.6" y="231" font-size="13" fill="#9db7d6" textLength="522.6" lengthAdjust="spacingAndGlyphs">fix(site): rename the About page sponsor classes so ad blockers sh…</text>
-    <text x="818" y="231" font-size="13" fill="#c2bcae" text-anchor="end">Dec 28</text>
+    <text x="37.6" y="231" font-size="13" fill="#c2bcae">6bb3e2b</text>
+    <text x="100" y="231" font-size="13" fill="#e0b15c">(worktree)</text>
+    <text x="232.6" y="231" font-size="13" fill="#9db7d6" textLength="390" lengthAdjust="spacingAndGlyphs">fix(docs): keep the scrollbar's room on every page</text>
+    <text x="818" y="231" font-size="13" fill="#c2bcae" text-anchor="end">Dec 29</text>
   </g>
   <g class="end"><text x="22" y="272" font-size="13" fill="#c2bcae">$</text><rect class="blink" x="37.6" y="260" width="7.8" height="15" fill="#9db7d6"/></g>
 </g>

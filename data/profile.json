@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 96540,
+    "tests": 96543,
     "functions": 913,
-    "executions": 2896200,
+    "executions": 2896290,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -556,7 +556,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3463,
+    "total": 3470,
     "counts": [
       0,
       2,
@@ -925,8 +925,8 @@
       4,
       12,
       9,
-      9,
-      0
+      8,
+      8
     ],
     "levels": [
       0,
@@ -1297,7 +1297,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1308,7 +1308,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32069
+      "stars": 32074
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1322,6 +1322,30 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 689,
+      "sha": "9e239d1",
+      "title": "docs(domination): add the MISP time story",
+      "date": "2026-12-31T13:48:02Z",
+      "url": "https://github.com/northguild/gmt/pull/689"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 694,
+      "sha": "ff77713",
+      "title": "fix(dox): row names and source links pass the axe gate",
+      "date": "2026-12-31T09:43:05Z",
+      "url": "https://github.com/northguild/gmt/pull/694"
+    },
+    {
+      "repo": "northguild/gmt",
+      "number": 692,
+      "sha": "acc6802",
+      "title": "docs(timescale): say that bracketed zones are refused",
+      "date": "2026-12-31T07:19:06Z",
+      "url": "https://github.com/northguild/gmt/pull/692"
+    },
     {
       "repo": "northguild/gmt",
       "number": 691,
@@ -1361,30 +1385,6 @@
       "title": "fix(docs): keep the scrollbar's room on every page",
       "date": "2026-12-29T12:19:16Z",
       "url": "https://github.com/northguild/worktree/pull/400"
-    },
-    {
-      "repo": "northguild/worktree",
-      "number": 399,
-      "sha": "21d3e27",
-      "title": "feat(docs): About page, and the header heart points at it",
-      "date": "2026-12-29T11:14:34Z",
-      "url": "https://github.com/northguild/worktree/pull/399"
-    },
-    {
-      "repo": "northguild/gmt",
-      "number": 684,
-      "sha": "f3c7279",
-      "title": "feat(dox): About page and header heart (DOX-G25, #682)",
-      "date": "2026-12-28T23:35:04Z",
-      "url": "https://github.com/northguild/gmt/pull/684"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 37,
-      "sha": "9249d0a",
-      "title": "fix(site): rename the About page sponsor classes so ad blockers show them",
-      "date": "2026-12-28T19:23:22Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/37"
     }
   ]
 }
