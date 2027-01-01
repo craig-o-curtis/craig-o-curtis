@@ -10,9 +10,9 @@
     }
   },
   "gmt": {
-    "tests": 96562,
+    "tests": 96564,
     "functions": 913,
-    "executions": 2896860,
+    "executions": 2896920,
     "timezones": [
       "Pacific/Niue",
       "America/New_York",
@@ -556,7 +556,7 @@
   ],
   "contributions": {
     "start": "2025-12-28",
-    "total": 3471,
+    "total": 3475,
     "counts": [
       0,
       2,
@@ -927,7 +927,7 @@
       9,
       8,
       9,
-      0
+      4
     ],
     "levels": [
       0,
@@ -1299,7 +1299,7 @@
       1,
       1,
       1,
-      0
+      1
     ]
   },
   "submissions": [
@@ -1310,7 +1310,7 @@
       "url": "https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1906",
       "state": "closed",
       "opened": "2026-11-14T18:46:26Z",
-      "stars": 32077
+      "stars": 32079
     },
     {
       "list": "roypriyanshu02/awesome-github-profile-readme",
@@ -1324,6 +1324,14 @@
     }
   ],
   "activity": [
+    {
+      "repo": "northguild/gmt",
+      "number": 697,
+      "sha": "637100c",
+      "title": "test(canary): run each bounded worker on its own page",
+      "date": "2027-01-01T13:34:16Z",
+      "url": "https://github.com/northguild/gmt/pull/697"
+    },
     {
       "repo": "northguild/gmt",
       "number": 695,
@@ -1379,14 +1387,6 @@
       "title": "fix(dox): thin vertical scrollbars in GMT's cyan (DOX-G26, #685)",
       "date": "2026-12-29T15:04:09Z",
       "url": "https://github.com/northguild/gmt/pull/686"
-    },
-    {
-      "repo": "northguild/northguild.dev",
-      "number": 38,
-      "sha": "8dad9c3",
-      "title": "fix(site): thin scrollbar, so the room kept for it is narrow",
-      "date": "2026-12-29T12:25:08Z",
-      "url": "https://github.com/northguild/northguild.dev/pull/38"
     }
   ]
 }
